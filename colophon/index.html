@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="ll-visits" content="https://xzmcziggohqojgdyhcoq.supabase.co|sb_publishable_VAib2rQVOgboKnBfvMUuZg_xSxTKKvy">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+<title>How this site is built — lil.lore</title>
+<meta name="description" content="The engineering behind lil.lore: a hand-written static site generator, zero dependencies, 28 KB of JavaScript, and a build that fails if the site stops being accessible or honest.">
+
+<link rel="canonical" href="https://lil-lore.com/colophon/">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="author" content="Jalil">
+<meta property="og:site_name" content="lil.lore">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How this site is built — lil.lore">
+<meta property="og:description" content="The engineering behind lil.lore: a hand-written static site generator, zero dependencies, 28 KB of JavaScript, and a build that fails if the site stops being accessible or honest.">
+<meta property="og:url" content="https://lil-lore.com/colophon/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lil-lore.com/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="lil.lore — Your vision. My hands.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How this site is built — lil.lore">
+<meta name="twitter:description" content="The engineering behind lil.lore: a hand-written static site generator, zero dependencies, 28 KB of JavaScript, and a build that fails if the site stops being accessible or honest.">
+<meta name="twitter:image" content="https://lil-lore.com/og/og-default.jpg">
+
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chillax-variable.46c35fc4.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/assets/css/main.79b09bec.css">
+<script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
+<script defer src="/assets/js/main.4f24b580.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Colophon","item":"https://lil-lore.com/colophon/"}]}</script>
+</head>
+<body class="page" data-page="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <a class="wordmark" href="/" aria-label="lil.lore DIGITAL STRATEGY / DESIGN / EXPERIENCE — home">
+      <span class="wordmark__name ">lil<span class="wordmark__dot" aria-hidden="true">.</span>lore</span>
+      <span class="wordmark__desc">DIGITAL STRATEGY / DESIGN / EXPERIENCE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul><li><a href="/work/">Work</a></li><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/field-notes/">Field Notes</a></li><li><a href="/data-stories/">Data Stories</a></li></ul>
+    </nav>
+    <a class="icon-btn" href="/search/" aria-label="Search this site">
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.4"/><path d="M12.7 12.7 17 17"/></svg>
+    </a>
+    <a class="btn btn--primary btn--sm site-header__cta" href="/contact/" data-cursor="link">Start a Project<span class="btn__orb" aria-hidden="true"></span></a>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Switch between light and dark">
+      <span class="visually-hidden">Dark mode</span>
+      <span class="theme-toggle__dot" aria-hidden="true"></span>
+    </button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle data-cursor="view" data-cursor-label="yup, this the menu">
+      <span class="visually-hidden">Menu</span>
+      <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu" data-mobile-menu>
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/work/">Work</a></li><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/field-notes/">Field Notes</a></li><li><a href="/data-stories/">Data Stories</a></li>
+      <li><a href="/search/">Search</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--primary" href="/contact/">Start a Project<span class="btn__orb" aria-hidden="true"></span></a>
+    
+  </div>
+</div>
+<main id="main" tabindex="-1">
+
+<header class="page-head">
+  <div class="container page-head__grid">
+    <div class="page-head__copy">
+      <p class="kicker">Colophon</p>
+      <h1 id="colophon-top" class="h1 page-head__title" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">How</span></span> <span class="sw"><span class="sw__i" style="--i:1">this</span></span> <span class="sw"><span class="sw__i" style="--i:2">site</span></span> <span class="sw"><span class="sw__i" style="--i:3">is</span></span> <span class="sw"><span class="sw__i" style="--i:4">built.</span></span></h1>
+      <p class="lede page-head__lede" data-reveal="fade" style="--d:.25s">Every page here is designed and built by one person. There is no framework underneath it and no template it started from. This page is the part of the work you cannot see by looking.</p>
+      
+    </div>
+    <figure class="art page-head__art" data-depth="0.12" data-reveal="art"><img src="/assets/img/chrome-ribbon-b.fd9b83a5.webp" srcset="/assets/img/chrome-ribbon-b-640.01df183d.webp 640w, /assets/img/chrome-ribbon-b.fd9b83a5.webp 1200w" sizes="(min-width: 900px) 36vw, 70vw" alt="A ribbon of mirror-polished chrome, folded back on itself." width="1200" height="1200" fetchpriority="high" decoding="async"></figure>
+  </div>
+</header>
+
+<section class="section section--tight" aria-labelledby="num-title">
+  <div class="container">
+    <h2 id="num-title" class="visually-hidden">The site in numbers</h2>
+    <div class="statrow" data-reveal="fade"><div><b>0</b><span>dependencies. Nothing is installed to build this site.</span></div><div><b>28 KB</b><span>of JavaScript a visitor downloads, gzipped.</span></div><div><b>1</b><span>third-party script, and it sets no cookies.</span></div><div><b>10,000</b><span>lines of my own code, give or take.</span></div></div>
+    <p class="cs-note measure" style="margin-top:1.75rem">Measured from the built site, not estimated. For comparison, a portfolio built on a typical React starter ships somewhere between 150 and 400 KB of JavaScript before any of its own code runs.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="fw-title">
+  <div class="container longform">
+    <h2 id="fw-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">No</span></span> <span class="sw"><span class="sw__i" style="--i:1">framework,</span></span> <span class="sw"><span class="sw__i" style="--i:2">on</span></span> <span class="sw"><span class="sw__i" style="--i:3">purpose.</span></span></h2>
+    <p class="measure" data-reveal="fade">A site like this one does not need React, and bringing it in would have cost the visitor more than it saved me. So the interactions here &mdash; the cursor, the scroll reveals, the page transitions, the booking prototype, the game in the footer &mdash; are plain JavaScript I wrote and own.</p>
+    <p class="measure" data-reveal="fade">That is a decision, not a limitation, and it comes with a trade. A framework would pay off the moment this became an application with real state across many screens, and on a team where other people need to read the code quickly. On a site this size the cost lands on whoever loads the page, which is the wrong person to charge.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="build-title">
+  <div class="container longform">
+    <h2 id="build-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">The</span></span> <span class="sw"><span class="sw__i" style="--i:1">build.</span></span></h2>
+    <p class="measure" data-reveal="fade">One file, about 420 lines of Node with nothing imported from outside it. Run it and the whole site appears in a folder, ready to deploy. It:</p>
+    <div class="cardgrid" data-reveal="fade"><div><h3>Content-hashes every asset</h3><p>Each file is renamed with a hash of its own contents, so a browser can cache it forever and still get the new one the moment it changes.</p></div><div><h3>Generates the image sizes</h3><p>One source image becomes the widths a phone and a desktop actually need, so neither downloads the other’s version.</p></div><div><h3>Bundles the CSS and JS itself</h3><p>Eighteen stylesheets and twenty-six scripts concatenate in a fixed order and get minified. No bundler, no config file.</p></div><div><h3>Writes the sitemap and search index</h3><p>The site has working search with no server and no search service behind it.</p></div></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ref-title">
+  <div class="container longform">
+    <h2 id="ref-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">What</span></span> <span class="sw"><span class="sw__i" style="--i:1">the</span></span> <span class="sw"><span class="sw__i" style="--i:2">build</span></span> <span class="sw"><span class="sw__i" style="--i:3">refuses</span></span> <span class="sw"><span class="sw__i" style="--i:4">to</span></span> <span class="sw"><span class="sw__i" style="--i:5">ship.</span></span></h2>
+    <p class="measure" data-reveal="fade">A second script runs after every build and checks the promises this site makes. If one of them has stopped being true, the build fails on my machine instead of on someone’s phone at a conference. It stops if:</p>
+    <ul class="checks cs-checks" role="list" data-reveal="fade"><li>A project page claims a paying client. Every project here is concept work or my own, and the build will not let that blur.</li><li>An article carries a placeholder date instead of a real one.</li><li>A heading level is skipped, an image has no alt text, or two elements share an id.</li><li>A link, an asset or a <code>url()</code> in the stylesheet points at something that is not there.</li><li>Tags close out of order. Browsers quietly repair this, which is exactly what hides the bug.</li><li>The contact form stops being something Netlify can detect and deliver, or starts claiming a success it cannot prove.</li><li>Reduced motion stops being honoured.</li><li>The site stops working with JavaScript switched off.</li><li>A colour pairing drops below the contrast rule.</li></ul>
+    <p class="measure" data-reveal="fade">The first one matters most to me. It is easy for a portfolio to let concept work read like paid work by saying nothing either way, so that check makes the honest label a condition of shipping rather than something I have to remember.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="type-title">
+  <div class="container longform">
+    <h2 id="type-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Type,</span></span> <span class="sw"><span class="sw__i" style="--i:1">colour</span></span> <span class="sw"><span class="sw__i" style="--i:2">and</span></span> <span class="sw"><span class="sw__i" style="--i:3">pictures.</span></span></h2>
+    <p class="measure" data-reveal="fade">Headlines are set in Chillax, everything else in JetBrains Mono, with Newsreader for the occasional italic. The fonts are cut down to only the characters this site actually uses and served as woff2, which took them well under half their original weight.</p>
+    <p class="measure" data-reveal="fade">The chrome shapes are not stock images. They are rendered from a small ray-marcher I wrote, which is why they share one light source and one metal across every page.</p>
+  </div>
+</section>
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-band__grid">
+    <figure class="art cta-band__art" data-depth="0.1" data-reveal="art"><img src="/assets/img/chrome-pearl.b9d93313.webp" srcset="/assets/img/chrome-pearl-700.b790ee06.webp 700w, /assets/img/chrome-pearl.b9d93313.webp 1200w" sizes="(min-width: 900px) 42vw, 80vw" alt="A flat, iridescent drop of liquid metal with soft pink, green and violet reflections." width="1200" height="1200" loading="lazy" decoding="async"></figure>
+    <div class="cta-band__copy">
+      <h2 id="cta-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Want</span></span> <span class="sw"><span class="sw__i" style="--i:1">to</span></span> <span class="sw"><span class="sw__i" style="--i:2">see</span></span> <span class="sw"><span class="sw__i" style="--i:3">the</span></span> <span class="sw"><span class="sw__i" style="--i:4">thinking</span></span> <span class="sw"><span class="sw__i" style="--i:5">behind</span></span> <span class="sw"><span class="sw__i" style="--i:6">a</span></span> <span class="sw"><span class="sw__i" style="--i:7">page?</span></span></h2>
+      <p class="lede cta-band__note">The work section shows the decisions. This page shows the machinery.</p>
+      <p><a class="btn btn--primary" href="/contact/" data-cursor="link">Start a Conversation<span class="btn__orb" aria-hidden="true"></span></a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__top container">
+    <div class="site-footer__brand">
+      <a class="wordmark wordmark--xl" href="/" aria-label="lil.lore — home"><span class="wordmark__name ">lil<span class="wordmark__dot" aria-hidden="true">.</span>lore</span></a>
+      <p class="site-footer__line">Thoughtful strategy. Refined design. Purposeful technology.</p>
+    </div>
+    <nav class="site-footer__col" aria-label="Studio">
+      <h2 class="site-footer__h">Studio</h2>
+      <ul>
+        <li><a href="/work/">Selected work</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/about/">About Jalil</a></li>
+        <li><a href="/field-notes/">Field Notes</a></li>
+        <li><a href="/data-stories/">Data Stories</a></li>
+        <li><a href="/play/">Play Chromey</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__col">
+      <h2 class="site-footer__h">Contact</h2>
+      <ul>
+        <li><a href="mailto:jalil@lil-lore.com">jalil@lil-lore.com</a></li>
+        <li><a href="/contact/">Start a project</a></li>
+        <li><a href="/colophon/">How this site is built</a></li>
+        <li><a href="/privacy/">Privacy notice</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom container">
+    <p>© 2026 lil.lore. Jalil, founder.</p>
+    <ul class="social" aria-label="Elsewhere">
+      <li><a href="https://www.linkedin.com/in/jalilperry" rel="me noopener"><span class="social__dot" aria-hidden="true"></span>LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/lil.lorestudio/" rel="me noopener"><span class="social__dot" aria-hidden="true"></span>Instagram</a></li>
+    </ul>
+  </div>
+  <div class="site-footer__meter container">
+    <p class="meter" title="Measured from the real files every time this site is built, compressed as it is served. Not typed in by hand.">
+      <span class="meter__item"><b>70 KB</b> of code</span>
+      <span class="meter__item"><b>277 KB</b> with every image</span>
+      <span class="meter__item"><b>1</b> tracker</span>
+      <span class="meter__item"><b>0</b> cookies</span>
+      <span class="meter__item meter__item--sig">built by hand</span>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Stories · lil.lore</title>
+<meta name="description" content="Interactive data stories by Jalil, founder of lil.lore — reporting, including BORGEN articles, drawn as charts.">
+<link rel="canonical" href="https://lil-lore.com/data-stories/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px}
+.card{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;text-decoration:none;min-height:220px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 30px rgba(48,52,56,.08);border-color:#cfccc4;color:var(--ink)}
+.card .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.card h3{font-family:'Chillax',sans-serif;font-weight:500;font-size:22px;line-height:1.15}
+.card p{font-size:13px;color:var(--muted)}
+.card .n{margin-top:auto;font-family:'Chillax',sans-serif;font-weight:500;font-size:28px;color:var(--orange)}
+</style></head>
+<body><div class="wrap">
+<nav><a class="logo" href="/">lil<b></b>lore</a><span style="font-size:13px">Data Stories</span></nav>
+<div class="kicker">lil.lore · Data Stories</div>
+<h1>Stories I care about, <em>drawn</em> as data</h1>
+<p class="dek">I started as a writer. These pieces turn reporting, including my own BORGEN articles, into interactive graphics.</p>
+<p class="byline">By Jalil</p>
+<div class="grid">
+  <a class="card" href="afrotech.html"><span class="k">Tech &amp; Culture</span><h3>From 650 to 40,000: AfroTech's first decade</h3><p>Ten years of attendance, from San Francisco to Houston.</p><span class="n">60×</span></a>
+  <a class="card" href="viral.html"><span class="k">Technology &amp; Giving · BORGEN</span><h3>120 million views in five days</h3><p>What "viral" was supposed to mean, and what happened instead.</p><span class="n">120M</span></a>
+  <a class="card" href="diamond-ball.html"><span class="k">Music &amp; Giving · Borgen Project</span><h3>Rihanna's Diamond Ball, year by year</h3><p>The gala I covered in 2017, charted against the rest.</p><span class="n">$5M+</span></a>
+  <a class="card" href="zendaya.html"><span class="k">Giving &amp; Culture · BORGEN</span><h3>Three birthdays, three causes</h3><p>How Zendaya spent three birthdays giving instead of celebrating.</p><span class="n">3</span></a>
+  <a class="card" href="tiny-desk.html"><span class="k">Music · NPR</span><h3>Inside Chloe x Halle's Tiny Desk</h3><p>A stage map of two voices and a nine-piece band.</p><span class="n">11</span></a>
+</div>
+
+
+<section class="origins">
+  <h2>Read the originals</h2>
+  <p class="lede">These pieces are rebuilt from articles I wrote for BORGEN Magazine and The Borgen Project. The reporting is still on their sites — search my name on either one, or take the whole set.</p>
+  <div class="origins__row">
+    <a class="origins__btn" href="https://www.borgenmagazine.com/?s=Jalil+Perry" rel="noopener">Search BORGEN Magazine</a>
+    <a class="origins__btn" href="https://borgenproject.org/?s=Jalil+Perry" rel="noopener">Search The Borgen Project</a>
+    <a class="origins__btn origins__btn--dl" href="/borgen-articles-jalil.zip" download>Download all 17 as PDFs <span>9 MB</span></a>
+  </div>
+  <p class="origins__fine">My byline sits at the foot of each article rather than on an author page, so searching the full name is the way to surface them all.</p>
+</section>
+<section class="ask">
+  <h2>Want one of these for your own story?</h2>
+  <p class="lede">If you have reporting, research or a pile of numbers that deserves to be seen rather than read, tell me about it. I build these for organisations and for people with something to prove.</p>
+  <form name="data-story" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="data-story">
+    <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <div class="row">
+      <div><label for="d-name">Your name</label><input id="d-name" name="name" required autocomplete="name"></div>
+      <div><label for="d-email">Email</label><input id="d-email" name="email" type="email" required autocomplete="email"></div>
+    </div>
+    <div><label for="d-story">What is the story?</label><textarea id="d-story" name="story" required placeholder="What happened, who it matters to, and the one number that surprised you."></textarea></div>
+    <div><label for="d-data">Where is the data? <span style="text-transform:none;letter-spacing:0;color:var(--muted)">(optional)</span></label><input id="d-data" name="data" placeholder="A link, a report, a spreadsheet — or say you have none yet"></div>
+    <button type="submit">Send it over</button>
+    <p class="fine">Goes straight to me. Nothing is published without your say-so.</p>
+  </form>
+</section>
+</div></body></html>

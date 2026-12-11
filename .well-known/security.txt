@@ -1,0 +1,4 @@
+Contact: https://lil-lore.com/contact/
+Expires: 2027-10-22T14:36:06Z
+Preferred-Languages: en
+Canonical: https://lil-lore.com/.well-known/security.txt

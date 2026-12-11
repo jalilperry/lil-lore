@@ -1,0 +1,15 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kAP+4Vcd128VvOF1ZI/h8f93GuowuEPSrNlh8rDH8hU=' 'sha256-kycaH/FSoYJ5GvX1XRzLaz9GrxVed9z+LryvJpfABzQ=' 'sha256-of+PBgf13bGLRFiw4s5+RkOFlvsNZoAITW77fV5FSfk=' 'sha256-ThoyXZvxiFYj/bwTt+DZwWYiIMS0MBNu1WgPi8+zcJc=' 'sha256-Yfhtr8veIX94hh1F+D8NjuhkAAF0WN4/0KfW8N00cbE=' 'sha256-MKEEwKSIhPGBGoX4njggU4nBAJbC5V+p6O1nHr6e9Qo=' https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com https://news.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co https://www.youtube.com https://en.wikipedia.org https://commons.wikimedia.org https://cloudflareinsights.com https://news.google.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://www.figma.com https://news.google.com https://accounts.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Permitted-Cross-Domain-Policies: none
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/contact/thanks/*
+  X-Robots-Tag: noindex
+/submitbrief/*
+  X-Robots-Tag: noindex, nofollow

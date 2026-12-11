@@ -1,0 +1,8 @@
+http://lil-lore.com/*    https://lil-lore.com/:splat    301!
+http://www.lil-lore.com/*  https://lil-lore.com/:splat  301!
+https://www.lil-lore.com/* https://lil-lore.com/:splat  301!
+/booth/*  /  301!
+/index.html  /  301!
+
+/work/lush-club   /work/lush/  301!
+/work/lush-club/*  /work/lush/  301!

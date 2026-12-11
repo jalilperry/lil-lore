@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three Birthdays, Three Causes · lil.lore</title>
+<meta name="description" content="Zendaya spent three birthdays giving instead of celebrating. The causes, the partners and the countries, drawn as a timeline.">
+<link rel="canonical" href="https://lil-lore.com/data-stories/zendaya.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.track{display:flex;gap:6px;margin:14px 0 6px}
+.track button{flex:1;border:0;padding:0;height:4px;border-radius:999px;background:#E3E1DB;cursor:pointer;transition:background .3s}
+.track button[aria-selected="true"]{background:var(--orange)}
+.years{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:18px}
+.years span{cursor:pointer}
+.years span[data-on="true"]{color:var(--ink)}
+.panel{min-height:200px}
+.panel[hidden]{display:none}
+.age{font-family:'Chillax',sans-serif;font-weight:500;font-size:clamp(34px,7vw,56px);line-height:1;color:var(--orange-ink)}
+.cause{font-family:'Chillax',sans-serif;font-weight:500;font-size:21px;margin:6px 0 10px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:16px}
+.meta div{border-top:1px solid var(--line);padding-top:8px}
+.meta .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);display:block;margin-bottom:3px}
+.places{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.places span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted)}
+.ctrl{display:flex;gap:8px;margin-top:18px}
+</style></head>
+<body><div class="wrap">
+<nav><a class="logo" href="index.html">lil<b></b>lore</a><a href="index.html">Data Stories</a></nav>
+
+<div class="kicker">Data Story · Giving &amp; Culture</div>
+<h1>Three birthdays, <em>three causes</em></h1>
+<p class="dek">In 2017 I wrote for BORGEN Magazine about how Zendaya spent three birthdays in a row giving money away instead of collecting it. The pattern is easier to see laid end to end.</p>
+<p class="byline">By Jalil · Revisited from <a href="https://www.borgenmagazine.com/zendaya-donated-to-charity/">BORGEN Magazine, December 6, 2017</a></p>
+
+<div class="figure">
+  <div class="fig-title">What each birthday went to</div>
+  <div class="fig-sub">Step through them, or let it run.</div>
+
+  <div class="track" role="tablist" aria-label="Choose a birthday">
+    <button role="tab" aria-selected="true" aria-controls="p0" id="t0"><span class="sr">18th birthday</span></button>
+    <button role="tab" aria-selected="false" aria-controls="p1" id="t1"><span class="sr">19th birthday</span></button>
+    <button role="tab" aria-selected="false" aria-controls="p2" id="t2"><span class="sr">20th birthday</span></button>
+  </div>
+  <div class="years"><span data-on="true">18th</span><span>19th</span><span>20th</span></div>
+
+  <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+    <div class="age">18th</div>
+    <div class="cause">A fundraiser to feed malnourished children</div>
+    <p>She raised money through feedONE, an initiative of the relief organisation Convoy of Hope, to feed more than 100 malnourished children.</p>
+    <div class="meta">
+      <div><span class="k">Partner</span>feedONE · Convoy of Hope</div>
+      <div><span class="k">Reached</span>More than 100 children</div>
+      <div><span class="k">Where</span>Three countries</div>
+    </div>
+    <div class="places"><span>Haiti</span><span>Tanzania</span><span>Philippines</span></div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+    <div class="age">19th</div>
+    <div class="cause">A fundraiser for one family she had met</div>
+    <p>After visiting South Africa with the UNAIDS Foundation, she met three brothers whose parents had died of AIDS, and launched a CrowdRise fundraiser for them.</p>
+    <div class="meta">
+      <div><span class="k">Partner</span>CrowdRise · UNAIDS Foundation</div>
+      <div><span class="k">Reached</span>One family, three boys</div>
+      <div><span class="k">Where</span>South Africa</div>
+    </div>
+    <div class="places"><span>South Africa</span></div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <div class="age">20th</div>
+    <div class="cause">$50,000 for women living in poverty</div>
+    <p>She teamed up with Convoy of Hope again and raised $50,000 for its Women's Empowerment Initiative, which works across five countries.</p>
+    <div class="meta">
+      <div><span class="k">Partner</span>Convoy of Hope</div>
+      <div><span class="k">Raised</span>$50,000</div>
+      <div><span class="k">Where</span>Five countries</div>
+    </div>
+    <div class="places"><span>El Salvador</span><span>Tanzania</span><span>Kenya</span><span>Philippines</span><span>Nicaragua</span></div>
+  </div>
+
+  <div class="ctrl"><button class="tog" id="play" aria-pressed="false">▶ Play all three</button></div>
+</div>
+<p class="note">Every figure here is as reported in my 2017 article. The three birthdays are not measured in the same units — children fed, one family, dollars raised — so they are laid out in order rather than charted against each other.</p>
+
+<div class="stats">
+  <div class="stat"><div class="n">100+</div><div class="l">children fed, 18th birthday</div></div>
+  <div class="stat"><div class="n">$50K</div><div class="l">raised for women in poverty, 20th birthday</div></div>
+  <div class="stat"><div class="n">1994</div><div class="l">the year Convoy of Hope was launched</div></div>
+</div>
+
+<div class="prose">
+<p>Zendaya was twenty-one when I wrote this. Three birthdays running, she had marked the day by giving money away, and twice she went back to the same organisation.</p>
+<p>What interested me then and still does is the shape of the giving rather than the size of it. The 18th was broad: more than a hundred children she would never meet, across Haiti, Tanzania and the Philippines. The 19th was the opposite, one family in South Africa whose three sons had lost both parents to AIDS. The 20th went wide again, $50,000 across five countries through Convoy of Hope's Women's Empowerment Initiative.</p>
+<p>Her connection to Convoy of Hope goes back to 2012, when she covered John Legend's "All of Me" to support relief after Hurricane Sandy. The organisation has been running since 1994, and feedONE, the initiative behind her first birthday fundraiser, now feeds more than 160,000 children across eleven countries.</p>
+<p>Rebuilt as a timeline, the thing my paragraphs buried comes forward: she alternated between reaching many strangers and reaching three boys by name. Most giving stories only tell you the first kind.</p>
+</div>
+
+
+<div class="vid" data-yt="" data-title="Zendaya covering “All of Me”" data-note="Her 2012 cover supporting Convoy of Hope after Hurricane Sandy."></div>
+<div class="sources"><strong>Source</strong><ul>
+<li>Jalil Perry, <a href="https://www.borgenmagazine.com/zendaya-donated-to-charity/">"Three Times Zendaya Donated to Charity on Her Birthday,"</a> BORGEN Magazine, December 6, 2017</li>
+</ul></div>
+<a class="back" href="index.html">← All data stories</a>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role="tab"]')),
+      panels=[0,1,2].map(function(i){return document.getElementById('p'+i)}),
+      marks=[].slice.call(document.querySelectorAll('.years span')),
+      btn=document.getElementById('play'), timer=null, at=0;
+
+  function show(i){
+    at=i;
+    tabs.forEach(function(t,k){t.setAttribute('aria-selected', k===i?'true':'false')});
+    panels.forEach(function(p,k){p.hidden = k!==i});
+    marks.forEach(function(m,k){m.setAttribute('data-on', k===i?'true':'false')});
+  }
+  function stop(){ clearInterval(timer); timer=null; btn.setAttribute('aria-pressed','false'); btn.textContent='▶ Play all three'; }
+  function play(){
+    if(timer){ stop(); return; }
+    btn.setAttribute('aria-pressed','true'); btn.textContent='❙❙ Pause';
+    timer=setInterval(function(){ show((at+1)%3); }, 3200);
+  }
+  tabs.forEach(function(t,i){ t.addEventListener('click', function(){ stop(); show(i); }); });
+  marks.forEach(function(m,i){ m.addEventListener('click', function(){ stop(); show(i); }); });
+  btn.addEventListener('click', play);
+
+  // Arrow keys move between birthdays, as a tablist should.
+  document.querySelector('.track').addEventListener('keydown', function(e){
+    var d = e.key==='ArrowRight' ? 1 : e.key==='ArrowLeft' ? -1 : 0;
+    if(!d) return;
+    e.preventDefault(); stop(); var n=(at+d+3)%3; show(n); tabs[n].focus();
+  });
+
+  // Start it moving when it comes into view, unless the reader asked for stillness.
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){ play(); o.disconnect(); } },{threshold:.4})
+      .observe(document.querySelector('.track'));
+  }
+})();
+</script>
+<script src="video.js"></script>
+</body></html>

@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="ll-visits" content="https://xzmcziggohqojgdyhcoq.supabase.co|sb_publishable_VAib2rQVOgboKnBfvMUuZg_xSxTKKvy">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+<title>Chromey — a lil.lore side quest — lil.lore</title>
+<meta name="description" content="Chromey, a small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, and it works with a keyboard.">
+
+<link rel="canonical" href="https://lil-lore.com/play/">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="author" content="Jalil">
+<meta property="og:site_name" content="lil.lore">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chromey — a lil.lore side quest — lil.lore">
+<meta property="og:description" content="Chromey, a small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, and it works with a keyboard.">
+<meta property="og:url" content="https://lil-lore.com/play/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lil-lore.com/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="lil.lore — Your vision. My hands.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chromey — a lil.lore side quest — lil.lore">
+<meta name="twitter:description" content="Chromey, a small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, and it works with a keyboard.">
+<meta name="twitter:image" content="https://lil-lore.com/og/og-default.jpg">
+
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/chillax-variable.46c35fc4.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/assets/css/main.79b09bec.css">
+<script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
+<script defer src="/assets/js/main.4f24b580.js"></script>
+<script defer src="/assets/js/game.7623e816.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","@id":"https://lil-lore.com/play/#game","name":"Chromey","url":"https://lil-lore.com/play/","description":"A small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, playable with a keyboard.","applicationCategory":"GameApplication","gamePlatform":"Web browser","playMode":"SinglePlayer","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Jalil"},"publisher":{"@id":"https://lil-lore.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://lil-lore.com/play/"}]}]</script>
+</head>
+<body class="page" data-page="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <a class="wordmark" href="/" aria-label="lil.lore DIGITAL STRATEGY / DESIGN / EXPERIENCE — home">
+      <span class="wordmark__name ">lil<span class="wordmark__dot" aria-hidden="true">.</span>lore</span>
+      <span class="wordmark__desc">DIGITAL STRATEGY / DESIGN / EXPERIENCE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul><li><a href="/work/">Work</a></li><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/field-notes/">Field Notes</a></li><li><a href="/data-stories/">Data Stories</a></li></ul>
+    </nav>
+    <a class="icon-btn" href="/search/" aria-label="Search this site">
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.4"/><path d="M12.7 12.7 17 17"/></svg>
+    </a>
+    <a class="btn btn--primary btn--sm site-header__cta" href="/contact/" data-cursor="link">Start a Project<span class="btn__orb" aria-hidden="true"></span></a>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" title="Switch between light and dark">
+      <span class="visually-hidden">Dark mode</span>
+      <span class="theme-toggle__dot" aria-hidden="true"></span>
+    </button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle data-cursor="view" data-cursor-label="yup, this the menu">
+      <span class="visually-hidden">Menu</span>
+      <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+<div id="mobile-menu" class="mobile-menu" data-mobile-menu>
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/work/">Work</a></li><li><a href="/services/">Services</a></li><li><a href="/about/">About</a></li><li><a href="/field-notes/">Field Notes</a></li><li><a href="/data-stories/">Data Stories</a></li>
+      <li><a href="/search/">Search</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--primary" href="/contact/">Start a Project<span class="btn__orb" aria-hidden="true"></span></a>
+    
+  </div>
+</div>
+<main id="main" tabindex="-1">
+
+<section class="section play-top" aria-labelledby="game-title">
+  <div class="container">
+    <div class="play-head">
+      <p class="play-kicker">Playground</p>
+      <div class="play-title" data-orbit data-orbit-chromey="/assets/img/chromey.08c9992e.webp">
+        <canvas class="play-title__cv play-title__cv--back" data-orbit-back aria-hidden="true"></canvas>
+        <h1 id="game-title" class="play-h1 play-h1--chrome">Chromey</h1>
+        <canvas class="play-title__cv play-title__cv--front" data-orbit-front aria-hidden="true"></canvas>
+      </div>
+    </div>
+    <div class="play-grid play-grid--three">
+      
+<!--nosearch-->
+<aside class="tick" data-leaderboard aria-labelledby="lb-title"
+       data-sb-url="https://xzmcziggohqojgdyhcoq.supabase.co"
+       data-sb-key="sb_publishable_VAib2rQVOgboKnBfvMUuZg_xSxTKKvy"
+       data-cities="/assets/data/cities.a3355bb9.txt">
+  <h2 class="tick__title" id="lb-title">The board</h2>
+  <div class="tick__cols">
+    <ol class="tick__col tick__col--up" data-lb-top aria-label="Top half"></ol>
+    <ol class="tick__col tick__col--down" data-lb-rest aria-label="Bottom half"></ol>
+  </div>
+  <p class="tick__empty muted" data-lb-empty hidden>Nobody yet. Go be first.</p>
+</aside>
+<!--/nosearch-->
+      <div class="play-grid__game">
+        
+<!--nosearch-->
+<div class="chromey" data-chromey
+     data-sprite-chromey="/assets/img/runner-chromey.f6938686.webp"
+     data-sprite-kroma="/assets/img/runner-kroma.08acf5e2.webp"
+     data-sprite-dot="/assets/img/chromey-dot.654269d3.webp">
+  <div class="chromey__hud">
+    <p class="chromey__stat"><span>Score</span><b data-score>0</b></p>
+    <p class="chromey__stat"><span>Dots</span><b data-dots>0</b></p>
+    <p class="chromey__stat chromey__stat--best"><span>Best</span><b data-best>0</b></p>
+  </div>
+
+  <canvas class="chromey__cv" width="900" height="620" tabindex="0"
+    aria-label="Chromey, a three-lane running game. Use the left and right arrow keys to change lane and the up arrow or space to jump. Press Escape to pause."></canvas>
+
+  <div class="chromey__panel" data-panel="start">
+    <p class="chromey__kicker">A lil.lore side quest</p>
+    <h2 class="h3">Ready?</h2>
+    <fieldset class="modes">
+      <legend class="visually-hidden">Mode</legend>
+      <label class="mode"><input type="radio" name="mode" value="classic" checked><span>Classic</span></label>
+      <label class="mode mode--tg"><input type="radio" name="mode" value="thanksgiving"><span>Thanksgiving</span></label>
+      <label class="mode mode--xm"><input type="radio" name="mode" value="christmas"><span>Christmas</span></label>
+    </fieldset>
+    <fieldset class="runners">
+      <legend class="visually-hidden">Who is running</legend>
+      <label class="runner">
+        <input type="radio" name="runner" value="chromey" checked>
+        <svg class="face face--chromey" viewBox="0 -16 124 140" role="img" aria-label="Chromey: a silver chrome ball with hazel-green eyes, heavy lids and a straight face.">
+  <defs>
+    <radialGradient id="f-chromey-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d7dbe0"/>
+      <stop offset=".75" stop-color="#9aa1a9"/><stop offset="1" stop-color="#4d545b"/>
+    </radialGradient>
+    <radialGradient id="f-chromey-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#b7c25a"/><stop offset=".6" stop-color="#6f8a3a"/><stop offset="1" stop-color="#3d5527"/>
+    </radialGradient>
+    <linearGradient id="f-chromey-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e2ee"/>
+    </linearGradient>
+    <linearGradient id="f-chromey-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9bfc6"/><stop offset="1" stop-color="#9198a0"/>
+    </linearGradient>
+    <radialGradient id="f-chromey-blush"><stop offset="0" stop-color="#ff6f91" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f-chromey-gold" cx="35%" cy="35%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#e9b630"/><stop offset="1" stop-color="#9a6a0c"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-chromey-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".5"/>
+  
+  <path d="M33 43 L53 41.5" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+       <path d="M68 37 Q79 30 90 36" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+  
+    <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-chromey-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="46.5" cy="58" r="7.6" fill="url(#f-chromey-iris)"/>
+    <circle cx="46.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="43.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="48.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+    <ellipse cx="78" cy="56" rx="11" ry="14" fill="url(#f-chromey-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="80.5" cy="58" r="7.6" fill="url(#f-chromey-iris)"/>
+    <circle cx="80.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="77.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="82.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+       <clipPath id="f-chromey-l1"><ellipse cx="44" cy="56" rx="11" ry="14"/></clipPath>
+       <clipPath id="f-chromey-l2"><ellipse cx="78" cy="56" rx="11" ry="14"/></clipPath>
+       <rect clip-path="url(#f-chromey-l1)" x="32" y="41" width="24" height="13" fill="url(#f-chromey-lid)"/>
+       <rect clip-path="url(#f-chromey-l2)" x="66" y="41" width="24" height="11" fill="url(#f-chromey-lid)"/>
+       <path d="M33 54 Q44 55.5 55 54" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+       <path d="M67 52 Q78 53.5 89 52" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M47 81 Q55 77 61 79 Q68 77 76 79 Q79 78 81 75.5 Q78 88 63 88 Q50 88 47 81 Z" fill="#a27c7a" stroke="#2a2420" stroke-width="2"/>
+       <path d="M48.5 81.5 Q63 82.5 80 77" fill="none" stroke="#4d3534" stroke-width="1.8" stroke-linecap="round"/>
+       <ellipse cx="61" cy="85" rx="6" ry="1.4" fill="#c9a3a1" opacity=".8"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="118.4" cy="71.0" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="75.1" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="77.3" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="76.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="73.2" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="68.8" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="65.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="64.7" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="66.9" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="112" cy="71" r="6.800000000000001" fill="#fff"/><circle cx="109.875" cy="68.875" r="2.55" fill="#eef1f4"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg>
+        <span><b>Chromey</b><small>Doesn’t smile. Doesn’t have to.</small></span>
+      </label>
+      <label class="runner runner--kroma">
+        <input type="radio" name="runner" value="kroma">
+        <svg class="face face--kroma" viewBox="0 -16 124 140" role="img" aria-label="Kroma Rose: a pink chrome ball with hazel-orange eyes, long lashes and glossy pink lips.">
+  <defs>
+    <radialGradient id="f-kroma-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#fff4f8"/><stop offset=".35" stop-color="#f7a9c9"/>
+      <stop offset=".75" stop-color="#e06a9e"/><stop offset="1" stop-color="#9e2f63"/>
+    </radialGradient>
+    <radialGradient id="f-kroma-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#f0a24a"/><stop offset=".6" stop-color="#b8621d"/><stop offset="1" stop-color="#6e3a14"/>
+    </radialGradient>
+    <linearGradient id="f-kroma-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e2ee"/>
+    </linearGradient>
+    <linearGradient id="f-kroma-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9bfc6"/><stop offset="1" stop-color="#9198a0"/>
+    </linearGradient>
+    <radialGradient id="f-kroma-blush"><stop offset="0" stop-color="#ff6f91" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f-kroma-gold" cx="35%" cy="35%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#e9b630"/><stop offset="1" stop-color="#9a6a0c"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-kroma-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".5"/>
+  <ellipse cx="34" cy="74" rx="8" ry="4.5" fill="url(#f-kroma-blush)"/><ellipse cx="90" cy="72" rx="8" ry="4.5" fill="url(#f-kroma-blush)"/>
+  <path d="M34 37 Q42 31 51 35" fill="none" stroke="#6b3a24" stroke-width="3" stroke-linecap="round"/>
+       <path d="M70 42 Q80 35 90 39" fill="none" stroke="#6b3a24" stroke-width="3" stroke-linecap="round"/>
+  
+    <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-kroma-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="45.5" cy="58" r="7.6" fill="url(#f-kroma-iris)"/>
+    <circle cx="45.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="42.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="47.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+       <path d="M33.5 50 q-7 -2 -10 -8 M33 55 q-8 0 -12 -4 M34 60 q-6 2 -10 0" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+       <path d="M68 58 Q78 50 89 56" fill="none" stroke="#2a2420" stroke-width="3.6" stroke-linecap="round"/>
+       <path d="M88 55 q4 -3 6 -7 M85 52.5 q3 -4 4 -8" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M50 80 Q60 76 72 77 Q80 77 84 73 Q82 90 68 92 Q55 93 50 80 Z" fill="#de2a64" stroke="#2a2420" stroke-width="2"/>
+       <path d="M54 81 Q64 80 80 77 Q76 87 67 88 Q58 88 54 81 Z" fill="#5c1024"/>
+       <ellipse cx="66" cy="86" rx="7" ry="2.6" fill="#f2849f"/>
+       <ellipse cx="60" cy="78.6" rx="4" ry="1.1" fill="#fff" opacity=".75"/>
+       <ellipse cx="62" cy="90" rx="5" ry="1.3" fill="#ff9dbd" opacity=".9"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="112" cy="70" r="7" fill="url(#f-kroma-gold)" stroke="#2a2420" stroke-width="2"/>
+       <path d="M108 71 H116" stroke="#2a2420" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg>
+        <span><b>Kroma Rose</b><small>Sweet. Until you’re in her lane.</small></span>
+      </label>
+    </fieldset>
+    <ul class="chromey__rules">
+      <li>Swipe or arrow keys: change lane</li>
+      <li>Tap or space: jump</li>
+      <li data-rule-dot>Orange dots: 50 points</li>
+      <li>5,000 points: one comeback</li>
+    </ul>
+    <div class="post-row">
+      <div class="field">
+        <label for="f-player">Your name</label>
+        <input id="f-player" name="player" type="text" maxlength="16" autocomplete="off"
+               placeholder="Anything you like" aria-describedby="e-player">
+        <p class="field__error" id="e-player" role="alert"></p>
+      </div>
+      <div class="field combo">
+        <label for="f-city">Where are you playing from?</label>
+        <input id="f-city" name="city" type="text" role="combobox" aria-expanded="false"
+               aria-controls="city-options" aria-autocomplete="list" autocomplete="off"
+               placeholder="Start typing a city" aria-describedby="h-city e-city">
+        <ul class="combo__list" id="city-options" data-city-list role="listbox" aria-label="Matching cities" hidden></ul>
+        <p class="field__hint visually-hidden" id="h-city">Start typing and pick the closest city from the list.</p>
+        <p class="field__error" id="e-city" role="alert"></p>
+      </div>
+    </div>
+    <button class="btn btn--primary" type="button" data-action="start">Start running<span class="btn__orb" aria-hidden="true"></span></button>
+  </div>
+
+  <div class="chromey__panel" data-panel="pause" hidden>
+    <h2 class="h4">Paused</h2>
+    <button class="btn btn--primary" type="button" data-action="resume">Resume<span class="btn__orb" aria-hidden="true"></span></button>
+  </div>
+
+  <div class="chromey__panel chromey__panel--revive" data-panel="revive" hidden>
+    <p class="chromey__kicker">You earned a comeback</p>
+    <p class="chromey__final"><b data-revive-left>10</b></p>
+    <div class="revive-bar" aria-hidden="true"><span data-revive-bar></span></div>
+    <p class="chromey__copy">Every 5,000 points buys one. Take it before the clock runs out.</p>
+    <button class="btn btn--primary" type="button" data-action="revive">Reincarnate<span class="btn__orb" aria-hidden="true"></span></button>
+    <p class="chromey__keys"><span>Tap the button, or press space</span></p>
+  </div>
+
+  <div class="chromey__panel" data-panel="over" hidden>
+    <div class="chromey__who" aria-hidden="true"><svg class="face face--chromey" viewBox="0 -16 124 140" aria-hidden="true">
+  <defs>
+    <radialGradient id="f-chromey-o-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d7dbe0"/>
+      <stop offset=".75" stop-color="#9aa1a9"/><stop offset="1" stop-color="#4d545b"/>
+    </radialGradient>
+    <radialGradient id="f-chromey-o-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#b7c25a"/><stop offset=".6" stop-color="#6f8a3a"/><stop offset="1" stop-color="#3d5527"/>
+    </radialGradient>
+    <linearGradient id="f-chromey-o-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e2ee"/>
+    </linearGradient>
+    <linearGradient id="f-chromey-o-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9bfc6"/><stop offset="1" stop-color="#9198a0"/>
+    </linearGradient>
+    <radialGradient id="f-chromey-o-blush"><stop offset="0" stop-color="#ff6f91" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f-chromey-o-gold" cx="35%" cy="35%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#e9b630"/><stop offset="1" stop-color="#9a6a0c"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-chromey-o-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".5"/>
+  
+  <path d="M33 43 L53 41.5" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+       <path d="M68 37 Q79 30 90 36" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+  
+    <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-chromey-o-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="46.5" cy="58" r="7.6" fill="url(#f-chromey-o-iris)"/>
+    <circle cx="46.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="43.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="48.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+    <ellipse cx="78" cy="56" rx="11" ry="14" fill="url(#f-chromey-o-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="80.5" cy="58" r="7.6" fill="url(#f-chromey-o-iris)"/>
+    <circle cx="80.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="77.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="82.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+       <clipPath id="f-chromey-o-l1"><ellipse cx="44" cy="56" rx="11" ry="14"/></clipPath>
+       <clipPath id="f-chromey-o-l2"><ellipse cx="78" cy="56" rx="11" ry="14"/></clipPath>
+       <rect clip-path="url(#f-chromey-o-l1)" x="32" y="41" width="24" height="13" fill="url(#f-chromey-o-lid)"/>
+       <rect clip-path="url(#f-chromey-o-l2)" x="66" y="41" width="24" height="11" fill="url(#f-chromey-o-lid)"/>
+       <path d="M33 54 Q44 55.5 55 54" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+       <path d="M67 52 Q78 53.5 89 52" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M47 81 Q55 77 61 79 Q68 77 76 79 Q79 78 81 75.5 Q78 88 63 88 Q50 88 47 81 Z" fill="#a27c7a" stroke="#2a2420" stroke-width="2"/>
+       <path d="M48.5 81.5 Q63 82.5 80 77" fill="none" stroke="#4d3534" stroke-width="1.8" stroke-linecap="round"/>
+       <ellipse cx="61" cy="85" rx="6" ry="1.4" fill="#c9a3a1" opacity=".8"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="118.4" cy="71.0" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="75.1" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="77.3" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="76.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="73.2" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="68.8" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="65.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="64.7" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="66.9" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="112" cy="71" r="6.800000000000001" fill="#fff"/><circle cx="109.875" cy="68.875" r="2.55" fill="#eef1f4"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg><svg class="face face--kroma" viewBox="0 -16 124 140" aria-hidden="true">
+  <defs>
+    <radialGradient id="f-kroma-o-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#fff4f8"/><stop offset=".35" stop-color="#f7a9c9"/>
+      <stop offset=".75" stop-color="#e06a9e"/><stop offset="1" stop-color="#9e2f63"/>
+    </radialGradient>
+    <radialGradient id="f-kroma-o-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#f0a24a"/><stop offset=".6" stop-color="#b8621d"/><stop offset="1" stop-color="#6e3a14"/>
+    </radialGradient>
+    <linearGradient id="f-kroma-o-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e2ee"/>
+    </linearGradient>
+    <linearGradient id="f-kroma-o-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9bfc6"/><stop offset="1" stop-color="#9198a0"/>
+    </linearGradient>
+    <radialGradient id="f-kroma-o-blush"><stop offset="0" stop-color="#ff6f91" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f-kroma-o-gold" cx="35%" cy="35%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#e9b630"/><stop offset="1" stop-color="#9a6a0c"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-kroma-o-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".5"/>
+  <ellipse cx="34" cy="74" rx="8" ry="4.5" fill="url(#f-kroma-o-blush)"/><ellipse cx="90" cy="72" rx="8" ry="4.5" fill="url(#f-kroma-o-blush)"/>
+  <path d="M34 37 Q42 31 51 35" fill="none" stroke="#6b3a24" stroke-width="3" stroke-linecap="round"/>
+       <path d="M70 42 Q80 35 90 39" fill="none" stroke="#6b3a24" stroke-width="3" stroke-linecap="round"/>
+  
+    <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-kroma-o-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="45.5" cy="58" r="7.6" fill="url(#f-kroma-o-iris)"/>
+    <circle cx="45.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="42.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="47.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+       <path d="M33.5 50 q-7 -2 -10 -8 M33 55 q-8 0 -12 -4 M34 60 q-6 2 -10 0" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+       <path d="M68 58 Q78 50 89 56" fill="none" stroke="#2a2420" stroke-width="3.6" stroke-linecap="round"/>
+       <path d="M88 55 q4 -3 6 -7 M85 52.5 q3 -4 4 -8" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M50 80 Q60 76 72 77 Q80 77 84 73 Q82 90 68 92 Q55 93 50 80 Z" fill="#de2a64" stroke="#2a2420" stroke-width="2"/>
+       <path d="M54 81 Q64 80 80 77 Q76 87 67 88 Q58 88 54 81 Z" fill="#5c1024"/>
+       <ellipse cx="66" cy="86" rx="7" ry="2.6" fill="#f2849f"/>
+       <ellipse cx="60" cy="78.6" rx="4" ry="1.1" fill="#fff" opacity=".75"/>
+       <ellipse cx="62" cy="90" rx="5" ry="1.3" fill="#ff9dbd" opacity=".9"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="112" cy="70" r="7" fill="url(#f-kroma-o-gold)" stroke="#2a2420" stroke-width="2"/>
+       <path d="M108 71 H116" stroke="#2a2420" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg></div>
+    <p class="chromey__kicker">Run over</p>
+    <p class="chromey__final"><b data-final>0</b></p>
+    <p class="chromey__copy" data-verdict></p>
+    <div class="btn-row">
+      <button class="btn btn--primary" type="button" data-action="post">Put it on the board<span class="btn__orb" aria-hidden="true"></span></button>
+      <button class="btn btn--ghost" type="button" data-action="again">Run again</button>
+      <a class="btn btn--ghost" href="/contact/">Hire the person who built this</a>
+    </div>
+    <p class="chromey__keys" data-submit-msg role="status" hidden></p>
+  </div>
+
+  <p class="visually-hidden" aria-live="polite" data-live></p>
+  <p class="chromey__audio">
+    <button class="chip" type="button" data-sound aria-pressed="true">Sound on</button>
+    <button class="chip chromey__fs" type="button" data-fullscreen aria-pressed="false"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-fs-label>Full screen</span></button>
+  </p>
+</div>
+<!--/nosearch-->
+        <noscript><p class="muted" style="margin-top:1rem">Chromey needs JavaScript. Everything else on this site works without it.</p></noscript>
+      </div>
+      <aside class="ipod-side" aria-labelledby="ipod-title">
+          <div class="ipod-copy">
+            <h2 id="ipod-title" class="h3">Studio sessions</h2>
+            <p class="muted">An ever-growing playlist</p>
+          </div>
+          <!--nosearch-->
+          <div class="nano-stage" data-nano-stage>
+            <div class="nano-rig" data-nano-rig>
+              <svg class="nano-cord" data-nano-cord aria-hidden="true"><path class="nano-cord__edge" d=""/><path class="nano-cord__body" d=""/><path class="nano-cord__shine" d=""/></svg>
+              <button class="nano-plug" type="button" data-nano-plug aria-pressed="false" aria-label="Unplug the iPod">
+                <span class="nano-plug__mark" aria-hidden="true"></span>
+              </button>
+              <span class="nano-cap" data-nano-cap aria-hidden="true">unplug</span>
+              <div class="ipod nano" data-ipod data-yt-list="PLQka26VYttIE" tabindex="-1">
+  <div class="nano__screen">
+    <div class="nano__status" aria-hidden="true"><span class="nano__st-off">iPod</span><span class="nano__st-on">Now Playing</span><i class="nano__batt"><b></b></i></div>
+    <div class="nano__np">
+      <div class="ipod__art" data-ipod-art></div>
+      <div class="nano__side">
+        <p class="ipod__now" data-ipod-now aria-live="polite"></p>
+        <div class="ipod__lw">
+          <ol class="ipod__list" data-ipod-list aria-label="Playlist" tabindex="-1"></ol>
+          <div class="ipod__rail" data-ipod-rail>
+            <button type="button" class="ipod__step" data-ipod-step="-1" aria-label="Scroll the playlist up"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 8l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="ipod__track" data-ipod-track aria-hidden="true"><span class="ipod__thumb" data-ipod-thumb></span></div>
+            <button type="button" class="ipod__step" data-ipod-step="1" aria-label="Scroll the playlist down"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="nano__menu">
+        <button class="nano__row is-on" type="button" data-ipod-wake><span>Studio Sessions</span><em aria-hidden="true">&rsaquo;</em></button>
+        <button class="nano__row" type="button" data-ipod-wake2><span>Shuffle Songs</span></button>
+        <span class="nano__row nano__row--dim" aria-hidden="true"><span>Settings</span></span>
+      </div>
+    </div>
+    <span class="nano__glare" aria-hidden="true"></span>
+  </div>
+  <div class="ipod__wheel nano__wheel" role="group" aria-label="Controls">
+    <button type="button" class="ipod__w ipod__w--menu" data-ipod-act="list" aria-label="Show the playlist">MENU</button>
+    <button type="button" class="ipod__w ipod__w--prev" data-ipod-act="prev" aria-label="Previous song"><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M3 1v10M13 1 4 6l9 5zM22 1l-9 5 9 5z" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    <button type="button" class="ipod__w ipod__w--next" data-ipod-act="next" aria-label="Next song"><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M21 1v10M11 1l9 5-9 5zM2 1l9 5-9 5z" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    <button type="button" class="ipod__w ipod__w--play" data-ipod-act="play" aria-label="Play or pause"><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M3 1l8 5-8 5zM14 1h3v10h-3zM19 1h3v10h-3z" fill="currentColor"/></svg></button>
+    <span class="ipod__hub nano__hub" aria-hidden="true"></span>
+  </div>
+  <span class="nano__port" aria-hidden="true"></span>
+</div>
+            </div>
+          </div>
+          <!--/nosearch-->
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="section globe-sec" aria-label="Where Chromey has been played">
+  <div class="container globe-wrap">
+    
+<!--nosearch-->
+<aside class="globe" data-globe
+       data-sb-url="https://xzmcziggohqojgdyhcoq.supabase.co" data-sb-key="sb_publishable_VAib2rQVOgboKnBfvMUuZg_xSxTKKvy"
+       data-cities="/assets/data/cities.a3355bb9.txt"
+       data-xy="/assets/data/cities-xy.12594427.bin"
+       data-land="/assets/data/land.35682dbe.b64"
+       data-orb="/assets/img/chrome-globe.ca2e7b7f.webp">
+  <p class="globe__kicker">Where it has been played</p>
+  <div class="globe__view">
+  <div class="globe__hud" data-globe-hud hidden>
+    <span class="globe__corners"></span>
+    <p class="globe__hud-city" data-hud-city></p>
+    <figure class="globe__card" data-hud-card hidden>
+      <img data-hud-img alt="" width="320" height="200">
+      <figcaption><span data-hud-cap></span> <a data-hud-credit rel="noopener" target="_blank"></a></figcaption>
+    </figure>
+    <span class="globe__spacer"></span>
+    <p class="globe__hud-who" data-hud-who></p>
+    <p class="globe__hud-meta"><span data-hud-coord></span><span data-hud-next></span></p>
+  </div>
+  <p class="visually-hidden" aria-live="polite" data-globe-live></p>
+  <canvas class="globe__cv" role="img"
+    aria-label="A slowly turning chrome globe with the continents stippled into the metal. An orange dot marks each city a player has posted a score from. Select a dot to fly over every city on the board."></canvas>
+  </div>
+  <p class="globe__cap" data-globe-caption></p>
+  <button class="visually-hidden-focusable globe__fly" type="button" data-globe-fly>Fly over every city</button>
+</aside>
+<!--/nosearch-->
+  </div>
+</section>
+<button class="phones" type="button" data-phones hidden aria-label="Back to the music">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 38v-6a22 22 0 0 1 44 0v6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><rect x="6" y="34" width="13" height="22" rx="6" fill="currentColor"/><rect x="45" y="34" width="13" height="22" rx="6" fill="currentColor"/></svg>
+  <span class="phones__eq" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<p class="container small muted play-credit">City list from <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, used under CC BY 4.0.</p>
+
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-band__grid">
+    <figure class="art cta-band__art" data-depth="0.1" data-reveal="art"><img src="/assets/img/chrome-pearl.b9d93313.webp" srcset="/assets/img/chrome-pearl-700.b790ee06.webp 700w, /assets/img/chrome-pearl.b9d93313.webp 1200w" sizes="(min-width: 900px) 42vw, 80vw" alt="A flat, iridescent drop of liquid metal with soft pink, green and violet reflections." width="1200" height="1200" loading="lazy" decoding="async"></figure>
+    <div class="cta-band__copy">
+      <h2 id="cta-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Now</span></span> <span class="sw"><span class="sw__i" style="--i:1">the</span></span> <span class="sw"><span class="sw__i" style="--i:2">serious</span></span> <span class="sw"><span class="sw__i" style="--i:3">version.</span></span></h2>
+      <p class="lede cta-band__note">Tell me what you are building and where you are stuck.</p>
+      <p><a class="btn btn--primary" href="/contact/" data-cursor="link">Start a Conversation<span class="btn__orb" aria-hidden="true"></span></a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__top container">
+    <div class="site-footer__brand">
+      <a class="wordmark wordmark--xl" href="/" aria-label="lil.lore — home"><span class="wordmark__name ">lil<span class="wordmark__dot" aria-hidden="true">.</span>lore</span></a>
+      <p class="site-footer__line">Thoughtful strategy. Refined design. Purposeful technology.</p>
+    </div>
+    <nav class="site-footer__col" aria-label="Studio">
+      <h2 class="site-footer__h">Studio</h2>
+      <ul>
+        <li><a href="/work/">Selected work</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/about/">About Jalil</a></li>
+        <li><a href="/field-notes/">Field Notes</a></li>
+        <li><a href="/data-stories/">Data Stories</a></li>
+        <li><a href="/play/">Play Chromey</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__col">
+      <h2 class="site-footer__h">Contact</h2>
+      <ul>
+        <li><a href="mailto:jalil@lil-lore.com">jalil@lil-lore.com</a></li>
+        <li><a href="/contact/">Start a project</a></li>
+        <li><a href="/colophon/">How this site is built</a></li>
+        <li><a href="/privacy/">Privacy notice</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom container">
+    <p>© 2026 lil.lore. Jalil, founder.</p>
+    <ul class="social" aria-label="Elsewhere">
+      <li><a href="https://www.linkedin.com/in/jalilperry" rel="me noopener"><span class="social__dot" aria-hidden="true"></span>LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/lil.lorestudio/" rel="me noopener"><span class="social__dot" aria-hidden="true"></span>Instagram</a></li>
+    </ul>
+  </div>
+  <div class="site-footer__meter container">
+    <p class="meter" title="Measured from the real files every time this site is built, compressed as it is served. Not typed in by hand.">
+      <span class="meter__item"><b>110 KB</b> of code</span>
+      <span class="meter__item"><b>600 KB</b> with every image</span>
+      <span class="meter__item"><b>1</b> tracker</span>
+      <span class="meter__item"><b>0</b> cookies</span>
+      <span class="meter__item meter__item--sig">built by hand</span>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

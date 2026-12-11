@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From 650 to 40,000: AfroTech's First Decade · lil.lore</title>
+<meta name="description" content="AfroTech&#x27;s first decade in numbers: attendance from 650 in San Francisco to 40,000 in Houston, drawn as a chart.">
+<link rel="canonical" href="https://lil-lore.com/data-stories/afrotech.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<nav><a class="logo" href="index.html">lil<b></b>lore</a><a href="index.html">Data Stories</a></nav>
+
+<div class="kicker">Data Story · Tech &amp; Culture</div>
+<h1>From 650 to <em>40,000</em>: AfroTech's first decade</h1>
+<p class="dek">The conference started as a few hundred tickets in San Francisco. Ten years later, it takes over a city.</p>
+<p class="byline">By Jalil · November 2026</p>
+
+<div class="stats">
+  <div class="stat"><div class="n">650</div><div class="l">tickets sold, 2016</div></div>
+  <div class="stat"><div class="n">40,000+</div><div class="l">attendees citywide, 2025</div></div>
+  <div class="stat"><div class="n">~60×</div><div class="l">growth from year one to its peak</div></div>
+</div>
+
+<div class="figure">
+  <div class="fig-title">AfroTech Conference attendance by year</div>
+  <div class="fig-sub">Hover or tap a bar. <span style="color:#E87532">■</span> Houston years &nbsp; <span style="color:#303438">■</span> earlier cities &nbsp; ⬚ virtual</div>
+  <svg id="chart" viewBox="0 0 800 380" width="100%" role="img" aria-label="Bar chart of AfroTech attendance from 650 in 2016 to over 40,000 in 2025"></svg>
+</div>
+<p class="note">Counts come from AfroTech and Blavity announcements. Early years count tickets sold; later years count attendees across the host city, so treat the line as the shape of the growth, not an exact census.</p>
+
+<div class="prose">
+<p>I was in Houston for AfroTech's 10th anniversary this year, and I tried to walk into every room. I worked the expo floor, then went from the Coca-Cola section to Google, and refueled at Pappadeaux in between. At Axon, I got my professional headshots taken. At Salesforce, we built our own AI agents. Those are just a few stops.</p>
+<p>I also used the week to launch my studio, lil.lore, and promote the Chromey game on its site. Every conversation felt like it could turn into something. So when I got home, I wanted to see how big this thing had really gotten.</p>
+<p>In 2016, Blavity founder Morgan DeBaun and her team planned for 400 people in San Francisco and sold more than 650 tickets. By 2019, attendance passed 10,000. The pandemic pushed it online, and when it came back in person in Austin, 25,000 people showed up.</p>
+<p>The move to Houston in 2024 is where the bars turn orange, and where the conference stopped fitting inside one building. 2025 crossed 40,000 attendees citywide. 2026 dipped to 35,000, but the story isn't one year's number. It's that a room built to prove Black technologists exist now needs an entire city to hold them.</p>
+</div>
+
+<div class="sources"><strong>Sources</strong><ul>
+<li><a href="https://afrotech.com/listicle/afrotech-then-and-now">AfroTech: Then and Now</a> (2016–2018)</li>
+<li><a href="https://afrotech.com/afrotech-conference-2026-houston">AfroTech: A decade of AfroTech</a> (2019, 2022, 2025)</li>
+<li><a href="https://afrotech.com/listicle/afrotech-conference-houston-2024/">AfroTech 2023 recap</a> (2023)</li>
+<li><a href="https://thehub.news/?p=45084">TheHub: Blavity holds AfroTech in Houston</a> (2024)</li>
+<li><a href="https://www.webull.com/news/15900946042515456">AfroTech 2026 press release</a> (2026)</li>
+</ul></div>
+<a class="back" href="index.html">← All data stories</a>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const d=[
+ {y:2016,v:650,c:"San Francisco",t:"650+ tickets sold (400 expected)"},
+ {y:2017,v:2200,c:"San Francisco",t:"2,200 ticket holders"},
+ {y:2018,v:4000,c:"San Francisco",t:"4,000+ attendees"},
+ {y:2019,v:10000,c:"Oakland",t:"Passed 10,000 attendees"},
+ {y:2020,v:null,c:"Virtual",t:"Held online during the pandemic"},
+ {y:2021,v:null,c:"Virtual",t:"Held online during the pandemic"},
+ {y:2022,v:25000,c:"Austin",t:"25,000 participants, back in person"},
+ {y:2023,v:25000,c:"Austin",t:"25,000 participants, 170 partners"},
+ {y:2024,v:37500,c:"Houston",t:"About 37,500 participants, first year in Houston"},
+ {y:2025,v:40000,c:"Houston",t:"40,000+ attendees citywide"},
+ {y:2026,v:35000,c:"Houston",t:"35,000 attendees, 10th anniversary"}];
+const s=document.getElementById('chart'),tip=document.getElementById('tip'),NS='http://www.w3.org/2000/svg';
+const L=56,R=780,T=20,B=330,max=45000,bw=(R-L)/d.length;
+const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);s.appendChild(e);return e};
+[0,10000,20000,30000,40000].forEach(g=>{const y=B-(g/max)*(B-T);el('line',{x1:L,x2:R,y1:y,y2:y,stroke:'#ECEAE4'});el('text',{x:L-10,y:y+4,'text-anchor':'end','font-size':11,fill:'#6B7075'}).textContent=g?g/1000+'k':'0'});
+d.forEach((p,i)=>{const x=L+i*bw+bw*.18,w=bw*.64;
+ const col=p.c==='Houston'?'#E87532':'#303438';
+ let r;
+ if(p.v==null){r=el('rect',{x,y:B-34,width:w,height:34,rx:6,fill:'none',stroke:'#B9BCC0','stroke-dasharray':'4 4'});}
+ else{const h=(p.v/max)*(B-T);r=el('rect',{x,y:B,width:w,height:0,rx:6,fill:col,class:'grow'});
+  setTimeout(()=>{r.setAttribute('y',B-h);r.setAttribute('height',h)},120+i*60);
+  const lab=el('text',{x:x+w/2,y:B-h-8,'text-anchor':'middle','font-size':11,fill:'#303438',opacity:0,class:'grow'});lab.textContent=p.v>=1000?(p.v/1000).toFixed(p.v%1000?1:0).replace('.0','')+'k':p.v;setTimeout(()=>lab.setAttribute('opacity',1),700+i*60);}
+ el('text',{x:x+w/2,y:B+20,'text-anchor':'middle','font-size':11,fill:'#6B7075'}).textContent="'"+String(p.y).slice(2);
+ const hit=el('rect',{x:L+i*bw,y:T,width:bw,height:B-T+26,fill:'transparent',tabindex:0,'aria-label':p.y+': '+p.t});
+ const show=e=>{const bb=hit.getBoundingClientRect();const x=e.clientX??(e.touches?e.touches[0].clientX:bb.left+bb.width/2),y=e.clientY??(e.touches?e.touches[0].clientY:bb.top+60);tip.innerHTML='<b>'+p.y+' · '+p.c+'</b><br>'+p.t;tip.style.opacity=1;tip.style.left=(x+12)+'px';tip.style.top=(y-10)+'px';r.setAttribute('opacity',.8)};
+ const hide=()=>{tip.style.opacity=0;r.setAttribute('opacity',1)};
+ hit.addEventListener('mousemove',show);hit.addEventListener('mouseleave',hide);hit.addEventListener('touchstart',show,{passive:true});hit.addEventListener('focus',show);hit.addEventListener('blur',hide);
+});
+</script>
+</body></html>

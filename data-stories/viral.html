@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>120 Million Views in Five Days · lil.lore</title>
+<meta name="description" content="How a single post reached 120 million views in five days, and what happened to giving afterwards.">
+<link rel="canonical" href="https://lil-lore.com/data-stories/viral.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;margin:8px 0 18px}
+.dot{aspect-ratio:1;border-radius:50%;background:#E3E1DB;transform:scale(.55);opacity:1;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s,background .4s}
+.dot.on{transform:scale(1);opacity:1;background:var(--chrome);box-shadow:inset 0 0 0 1px #c9ccd0}
+.dot.goal{transform:scale(1);opacity:1;background:var(--orange)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-2px;margin-right:6px}
+.ctrl{display:flex;gap:8px;margin-bottom:10px}
+</style></head>
+<body><div class="wrap">
+<nav><a class="logo" href="index.html">lil<b></b>lore</a><a href="index.html">Data Stories</a></nav>
+
+<div class="kicker">Data Story · Technology &amp; Giving</div>
+<h1><em>120 million</em> views in five days</h1>
+<p class="dek">In 2017, I wrote for BORGEN Magazine about how technology and celebrity can move the world toward the poor. One number from that story still stops me.</p>
+<p class="byline">By Jalil · Revisited from <a href="https://www.borgenmagazine.com/impact-on-the-worlds-poor/">BORGEN Magazine, October 29, 2017</a></p>
+
+<div class="figure">
+  <div class="fig-title">What "viral" was supposed to look like, vs. what happened</div>
+  <div class="fig-sub">Each dot = 1 million views.</div>
+  <div class="legend"><span><i style="background:#E87532"></i>The goal: up to 1 million views in a year</span><span><i style="background:linear-gradient(135deg,#fff,#b9bcc0);box-shadow:inset 0 0 0 1px #c9ccd0"></i>The reality: 120 million in five days</span></div>
+  <div class="ctrl"><button class="tog" id="play" aria-pressed="false">▶ Play the five days</button></div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <p class="big" id="count" aria-live="polite">1M</p>
+  <p style="font-size:12px;color:var(--muted)" id="day">The goal, for a whole year</p>
+</div>
+<p class="note">Figures as reported in my 2017 article, citing filmmaker Jason Russell on the Kony 2012 campaign.</p>
+
+<div class="stats">
+  <div class="stat"><div class="n">120×</div><div class="l">the original goal, in five days</div></div>
+  <div class="stat"><div class="n">$32M</div><div class="l">raised by Invisible Children</div></div>
+  <div class="stat"><div class="n">$1.75M</div><div class="l">Rihanna's gift to a Barbados cancer hospital, 2012</div></div>
+</div>
+
+<div class="prose">
+<p>When Jason Russell's team at Invisible Children released the Kony 2012 video, success meant half a million to a million views within the year. Boosted by celebrity voices, including Rihanna's, it hit 120 million views in five days. The San Diego nonprofit, which had up to 300 staff, interns and volunteers at its peak, raised $32 million for the cause.</p>
+<p>That same year, Rihanna gave $1.75 million to a cancer hospital in Bridgetown, Barbados, in honor of her late grandmother. Two very different kinds of giving, one through a check and one through a share button, and both reached people faster than they could have a decade earlier.</p>
+<p>I wrote that piece as a 2017 intern. Rebuilding it as a graphic, the dots make the argument better than my paragraphs did: one orange dot of expectation, swallowed by 119 more nobody planned for. That's the power, and the responsibility, of the platforms we design.</p>
+</div>
+
+
+<div class="vid" data-yt="Y4MnpzG5Sqc" data-title="KONY 2012" data-note="Invisible Children — the video behind the 120 million figure."></div>
+<div class="sources"><strong>Source</strong><ul>
+<li>Jalil Perry, <a href="https://www.borgenmagazine.com/impact-on-the-worlds-poor/">"Philanthropic Efforts: Rihanna &amp; Technology's Impact on the World's Poor,"</a> BORGEN Magazine, October 29, 2017</li>
+</ul></div>
+<a class="back" href="index.html">← All data stories</a>
+</div>
+<script>
+const box=document.getElementById('dots'),cnt=document.getElementById('count'),day=document.getElementById('day'),btn=document.getElementById('play');
+const dots=[];for(let i=0;i<120;i++){const d=document.createElement('div');d.className='dot'+(i===0?' goal':'');box.appendChild(d);dots.push(d)}
+let timer=null;
+function reset(){dots.forEach((d,i)=>{if(i)d.classList.remove('on')});cnt.textContent='1M';day.textContent='The goal, for a whole year'}
+function play(){clearInterval(timer);reset();btn.setAttribute('aria-pressed','true');btn.textContent='↺ Replay';let i=1;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce){dots.forEach((d,k)=>k&&d.classList.add('on'));cnt.textContent='120M';day.textContent='Five days after release';return}
+ timer=setInterval(()=>{dots[i].classList.add('on');cnt.textContent=(i+1)+'M';i++;if(i>=120){day.textContent='Five days after release';clearInterval(timer);btn.setAttribute('aria-pressed','false')}},28)}
+btn.onclick=play;
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){setTimeout(play,400);o.disconnect()}},{threshold:.5}).observe(box);
+</script>
+<script src="video.js"></script>
+</body></html>
