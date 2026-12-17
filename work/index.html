@@ -39,6 +39,29 @@
 <script defer src="/assets/js/main.4f24b580.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://lil-lore.com/work/"}]}</script>
+<style>
+.work-jump{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:-1.5rem;margin-bottom:0}
+.work-jump a{display:inline-flex;align-items:center;gap:.55rem;min-height:48px;padding:.3rem 1.05rem .3rem .4rem;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface,transparent);color:var(--ink);text-decoration:none;font-size:var(--fs-small);font-weight:500;transition:border-color .2s,transform .2s}
+.work-jump a:hover{border-color:var(--orange);transform:translateY(-1px)}
+.work-jump a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.work-jump img{width:38px;height:38px}
+.chrome-title{font-family:var(--display);font-weight:600;letter-spacing:-.05em;line-height:.95;padding-bottom:.1em;width:fit-content;max-width:100%;background:linear-gradient(176deg,#ffe9d6 0,#ffb37a 14%,#e87532 30%,#a8470f 46%,#4a1c03 52%,#c85a17 58%,#f59a55 72%,#ffd9b8 84%,#d9681f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(74,28,3,.35)) drop-shadow(0 10px 18px rgba(232,117,50,.2))}
+@media (forced-colors:active){.chrome-title{background:0 0;color:CanvasText;-webkit-text-fill-color:CanvasText;filter:none}}
+.work-sec{scroll-margin-top:96px}
+.work-sec.section{padding-block:clamp(2rem,1rem + 3.5vw,4rem)}
+.work-sec .work-grid{row-gap:clamp(1.75rem,3.5vw,3.25rem)}
+.work-sec__title{font-size:clamp(2.3rem,1.2rem + 3.8vw,4.5rem)}
+.work-sec__head{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.4rem);margin-bottom:clamp(1.1rem,2.4vw,1.9rem)}
+.work-sec__icon{width:clamp(60px,7vw,92px);height:auto;flex:none}
+.work-sec__lede{margin-top:.35rem;max-width:44ch}
+.hd-mock{display:grid;align-content:start;gap:.55rem;padding:1.1rem 1.25rem;background:#fff;color:#2b2f33;height:100%;font-size:.78rem}
+.hd-mock b{font-family:var(--font);font-weight:500;font-size:1.35rem;letter-spacing:-.02em}
+.hd-sub{color:#6b7076}
+.hd-steps{display:flex;gap:.4rem;flex-wrap:wrap}
+.hd-steps i{font-style:normal;padding:.25rem .6rem;border-radius:999px;background:#fbe9dc;color:#a8470f;font-weight:500}
+.hd-lines{display:grid;gap:.4rem;margin-top:.3rem}
+.hd-lines i{display:block;height:.5rem;border-radius:4px;background:#e7e9ec}
+</style>
 </head>
 <body class="page" data-page="work">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -85,8 +108,8 @@
   <div class="container page-head__grid">
     <div class="page-head__copy">
       <p class="kicker">Selected work</p>
-      <h1 id="page-title" class="h1 page-head__title" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Five</span></span> <span class="sw"><span class="sw__i" style="--i:1">projects.</span></span> <span class="sw"><span class="sw__i" style="--i:2">None</span></span> <span class="sw"><span class="sw__i" style="--i:3">of</span></span> <span class="sw"><span class="sw__i" style="--i:4">them</span></span> <span class="sw"><span class="sw__i" style="--i:5">pretend.</span></span></h1>
-      <p class="lede page-head__lede" data-reveal="fade" style="--d:.25s">One initiative launching soon, one independent case study of a product I use, and three concept projects. None is paid client work. Every page says what was designed, what was not built, and what would come next.</p>
+      <h1 id="page-title" class="h1 page-head__title" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Five</span></span> <span class="sw"><span class="sw__i" style="--i:1">projects,</span></span> <span class="sw"><span class="sw__i" style="--i:2">none</span></span> <span class="sw"><span class="sw__i" style="--i:3">of</span></span> <span class="sw"><span class="sw__i" style="--i:4">them</span></span> <span class="sw"><span class="sw__i" style="--i:5">pretend</span></span></h1>
+      <p class="lede page-head__lede" data-reveal="fade" style="--d:.25s">One initiative launching soon, one independent case study of a product I use, and three concept projects. None is paid client work. Every page says what was designed, what was not built, and what would come next. Teaching materials from my English classroom are under Instruction.</p>
       
     </div>
     <figure class="art page-head__art" data-depth="0.12" data-reveal="art"><img src="/assets/img/chrome-pebble.6ff07d52.webp" srcset="/assets/img/chrome-pebble-560.2988f0aa.webp 560w, /assets/img/chrome-pebble.6ff07d52.webp 1000w" sizes="(min-width: 900px) 36vw, 70vw" alt="A soft, river-stone shape of mirror-polished chrome." width="1000" height="1000" fetchpriority="high" decoding="async"></figure>
@@ -105,9 +128,18 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="projects-title">
+<nav class="work-jump container" aria-label="Work sections">
+  <a href="#web-design"><img src="/assets/img/icon-ux.10c118b6.svg" alt="" width="120" height="120">UX / Web Design</a>
+  <a href="#case-studies"><img src="/assets/img/icon-case.f71cfb74.svg" alt="" width="120" height="120">UX Case Studies</a>
+  <a href="#instruction"><img src="/assets/img/icon-teach.b31235da.svg" alt="" width="120" height="120">Instruction</a>
+</nav>
+<section class="section work-sec" id="web-design" aria-labelledby="sec-web">
   <div class="container">
-    <h2 id="projects-title" class="visually-hidden">Projects</h2>
+    <div class="sec-head work-sec__head">
+      <img class="work-sec__icon" src="/assets/img/icon-ux.10c118b6.svg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <div><h2 id="sec-web" class="chrome-title work-sec__title">UX / Web Design</h2>
+      <p class="work-sec__lede muted" data-reveal="fade">Websites and product concepts, from strategy to screens</p></div>
+    </div>
     <div class="work-grid"><article class="work-card work-card--feature" data-reveal="fade">
   <div class="work-card__media"><div class="pv pv--bridgepridenc" style="view-transition-name: vt-bridgepridenc"><img src="/assets/img/chrome-pearl.b9d93313.webp" srcset="/assets/img/chrome-pearl-700.b790ee06.webp 700w, /assets/img/chrome-pearl.b9d93313.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1200" height="1200" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--desk" aria-hidden="true"><div class="dev__bar"><i></i><i></i><i></i><span>Concept screen: homepage</span></div><div class="scr"><div class="scr__in bp"><div class="bp-nav"><span class="bp-logo"><i class="bp-mark"></i>BridgePrideNC</span><nav><span>Directory</span><span>Resources</span><span>Opportunities</span><span>About</span></nav><span class="bp-btn">List your business</span></div>
 <div class="bp-hero"><div>
@@ -130,6 +162,37 @@
     <ul class="taglist" role="list"><li>Digital strategy</li><li>Information architecture</li><li>UX/UI design</li><li>Community platform</li></ul>
   </div>
 </article><article class="work-card" data-reveal="fade">
+  <div class="work-card__media"><div class="pv pv--small-business-website" style="view-transition-name: vt-small-business-website"><img src="/assets/img/chrome-pebble.6ff07d52.webp" srcset="/assets/img/chrome-pebble-560.2988f0aa.webp 560w, /assets/img/chrome-pebble.6ff07d52.webp 1000w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1000" height="1000" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--desk" aria-hidden="true"><div class="dev__bar"><i></i><i></i><i></i><span>Concept screen: homepage</span></div><div class="scr"><div class="scr__in fs"><div class="fs-top"><span>Fictional business · example content</span><span>Mon to Sat · Free estimates</span></div><div class="fs-nav"><span class="logo"><i></i>Fieldstone</span><nav><span>Services</span><span>Projects</span><span>About</span><span>Service area</span></nav><span class="fs-btn">Request a quote</span></div>
+<div class="fs-hero"><div><span class="fs-eyebrow">Home repair and small renovations</span><div class="mh mh1">Repairs done right, the first time.</div><p>Straightforward quotes, tidy work and clear updates from first visit to final walkthrough.</p><div class="row"><span class="fs-btn">Request a quote</span><span class="fs-btn fs-btn--l">See recent projects</span></div></div><div class="fs-photo"><b>Photo placeholder</b></div></div>
+<div class="fs-trust"><span><b>Free</b> written estimates</span><span><b>Clear</b> scope and schedule</span><span><b>One</b> point of contact</span></div>
+<div class="fs-svc"><div><div class="mh mh3">Carpentry and trim</div><p>Doors, shelving, repairs.</p></div><div><div class="mh mh3">Painting and finishing</div><p>Interior rooms and exteriors.</p></div><div><div class="mh mh3">Fixtures and fittings</div><p>Taps, lights and hardware.</p></div><div><div class="mh mh3">Small renovations</div><p>Kitchens, baths, flooring.</p></div></div></div></div></div></div></div></div>
+  <div class="work-card__body">
+    <div class="badge-row"><span class="badge badge--proposed">Concept, not a client engagement</span></div>
+    <h3 class="work-card__title h3"><a href="/work/small-business-website/" data-cursor="view">Premium small-business website</a></h3>
+    <p class="work-card__type label">Concept project</p>
+    <p class="work-card__sum">A responsive website concept for a fictional home-repair business: clear structure, a quote-focused conversion path, and an implementation plan.</p>
+    <ul class="taglist" role="list"><li>Wireframing</li><li>UI design</li><li>Responsive layout</li><li>Conversion</li></ul>
+  </div>
+</article><article class="work-card" data-reveal="fade">
+  <div class="work-card__media"><div class="pv pv--brief-builder" style="view-transition-name: vt-brief-builder"><img src="/assets/img/chrome-knot.d08cedfe.webp" srcset="/assets/img/chrome-knot-640.c1d5a101.webp 640w, /assets/img/chrome-knot.d08cedfe.webp 1100w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1100" height="1100" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--phone " aria-hidden="true"><div class="scr"><div class="scr__in bb"><div class="bbm"><span class="step">Your brief is ready</span><div class="mh mh2">One-page brief</div><div class="doc"><b>Project</b><span>Website for a local service business</span><b>Main goal</b><span>Get people to request a quote</span><b>Suggested pages</b><ul><li>Home</li><li>Services</li><li>Recent projects</li><li>Request a quote</li><li>About and contact</li></ul></div><div class="go">Copy brief</div></div></div></div></div></div></div></div>
+  <div class="work-card__body">
+    <div class="badge-row"><span class="badge badge--proposed">Concept with a clickable prototype</span></div>
+    <h3 class="work-card__title h3"><a href="/work/brief-builder/" data-cursor="view">Brief Builder</a></h3>
+    <p class="work-card__type label">Interactive product concept</p>
+    <p class="work-card__sum">A guided tool concept that helps first-time website owners turn a vague idea into a one-page brief and a suggested sitemap. Try the prototype in your browser.</p>
+    <ul class="taglist" role="list"><li>Product concept</li><li>User flows</li><li>Prototyping</li><li>Accessibility</li></ul>
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="section work-sec" id="case-studies" aria-labelledby="sec-case">
+  <div class="container">
+    <div class="sec-head work-sec__head">
+      <img class="work-sec__icon" src="/assets/img/icon-case.f71cfb74.svg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <div><h2 id="sec-case" class="chrome-title work-sec__title">UX Case Studies</h2>
+      <p class="work-sec__lede muted" data-reveal="fade">Real problems, researched and redesigned</p></div>
+    </div>
+    <div class="work-grid"><article class="work-card" data-reveal="fade">
   <div class="work-card__media"><div class="pv pv--lush-club" style="view-transition-name: vt-lush-club"><img src="/assets/img/chrome-chain.5fff79f8.webp" srcset="/assets/img/chrome-chain-640.306821e8.webp 640w, /assets/img/chrome-chain.5fff79f8.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1200" height="1200" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--phone " aria-hidden="true"><div class="scr"><div class="scr__in lc-scr"><div class="lc">
   <div class="lc-bar"><span class="lc-x" aria-hidden="true">×</span><b>Lush Club</b></div>
   <div class="lc-body lc-body--win">
@@ -161,26 +224,23 @@
     <p class="work-card__sum">A booking experience that doesn't make guests memorize a service code.</p>
     <ul class="taglist" role="list"><li>UX research</li><li>Wireframes</li><li>Booking flow</li><li>Brand</li></ul>
   </div>
-</article><article class="work-card" data-reveal="fade">
-  <div class="work-card__media"><div class="pv pv--small-business-website" style="view-transition-name: vt-small-business-website"><img src="/assets/img/chrome-pebble.6ff07d52.webp" srcset="/assets/img/chrome-pebble-560.2988f0aa.webp 560w, /assets/img/chrome-pebble.6ff07d52.webp 1000w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1000" height="1000" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--desk" aria-hidden="true"><div class="dev__bar"><i></i><i></i><i></i><span>Concept screen: homepage</span></div><div class="scr"><div class="scr__in fs"><div class="fs-top"><span>Fictional business · example content</span><span>Mon to Sat · Free estimates</span></div><div class="fs-nav"><span class="logo"><i></i>Fieldstone</span><nav><span>Services</span><span>Projects</span><span>About</span><span>Service area</span></nav><span class="fs-btn">Request a quote</span></div>
-<div class="fs-hero"><div><span class="fs-eyebrow">Home repair and small renovations</span><div class="mh mh1">Repairs done right, the first time.</div><p>Straightforward quotes, tidy work and clear updates from first visit to final walkthrough.</p><div class="row"><span class="fs-btn">Request a quote</span><span class="fs-btn fs-btn--l">See recent projects</span></div></div><div class="fs-photo"><b>Photo placeholder</b></div></div>
-<div class="fs-trust"><span><b>Free</b> written estimates</span><span><b>Clear</b> scope and schedule</span><span><b>One</b> point of contact</span></div>
-<div class="fs-svc"><div><div class="mh mh3">Carpentry and trim</div><p>Doors, shelving, repairs.</p></div><div><div class="mh mh3">Painting and finishing</div><p>Interior rooms and exteriors.</p></div><div><div class="mh mh3">Fixtures and fittings</div><p>Taps, lights and hardware.</p></div><div><div class="mh mh3">Small renovations</div><p>Kitchens, baths, flooring.</p></div></div></div></div></div></div></div></div>
-  <div class="work-card__body">
-    <div class="badge-row"><span class="badge badge--proposed">Concept, not a client engagement</span></div>
-    <h3 class="work-card__title h3"><a href="/work/small-business-website/" data-cursor="view">Premium small-business website</a></h3>
-    <p class="work-card__type label">Concept project</p>
-    <p class="work-card__sum">A responsive website concept for a fictional home-repair business: clear structure, a quote-focused conversion path, and an implementation plan.</p>
-    <ul class="taglist" role="list"><li>Wireframing</li><li>UI design</li><li>Responsive layout</li><li>Conversion</li></ul>
+</article></div>
   </div>
-</article><article class="work-card" data-reveal="fade">
-  <div class="work-card__media"><div class="pv pv--brief-builder" style="view-transition-name: vt-brief-builder"><img src="/assets/img/chrome-knot.d08cedfe.webp" srcset="/assets/img/chrome-knot-640.c1d5a101.webp 640w, /assets/img/chrome-knot.d08cedfe.webp 1100w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1100" height="1100" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--phone " aria-hidden="true"><div class="scr"><div class="scr__in bb"><div class="bbm"><span class="step">Your brief is ready</span><div class="mh mh2">One-page brief</div><div class="doc"><b>Project</b><span>Website for a local service business</span><b>Main goal</b><span>Get people to request a quote</span><b>Suggested pages</b><ul><li>Home</li><li>Services</li><li>Recent projects</li><li>Request a quote</li><li>About and contact</li></ul></div><div class="go">Copy brief</div></div></div></div></div></div></div></div>
+</section>
+<section class="section work-sec" id="instruction" aria-labelledby="sec-teach">
+  <div class="container">
+    <div class="sec-head work-sec__head">
+      <img class="work-sec__icon" src="/assets/img/icon-teach.b31235da.svg" alt="" width="120" height="120" loading="lazy" decoding="async">
+      <div><h2 id="sec-teach" class="chrome-title work-sec__title">Instruction</h2>
+      <p class="work-sec__lede muted" data-reveal="fade">HyperDocs, a lesson plan and a class website from my English classroom</p></div>
+    </div>
+    <div class="work-grid"><article class="work-card work-card--feature" data-reveal="fade">
+  <div class="work-card__media"><div class="pv pv--teach"><img src="/assets/img/chrome-ribbon-b.fd9b83a5.webp" srcset="/assets/img/chrome-ribbon-b-640.01df183d.webp 640w, /assets/img/chrome-ribbon-b.fd9b83a5.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" alt="" width="1200" height="1200" class="pv__art" loading="lazy" decoding="async"><div class="pv__mock"><div class="dev dev--desk" aria-hidden="true"><div class="dev__bar"><i></i><i></i><i></i><span>HyperDoc: Oedipus Rex</span></div><div class="scr"><div class="scr__in hd-mock"><b>Oedipus Rex</b><span class="hd-sub">Sophocles, translated by David Grene</span><div class="hd-steps"><i>Define</i><i>Read &amp; Discuss</i><i>Reflect</i></div><div class="hd-lines"><i></i><i></i><i style="width:72%"></i></div></div></div></div></div></div></div>
   <div class="work-card__body">
-    <div class="badge-row"><span class="badge badge--proposed">Concept with a clickable prototype</span></div>
-    <h3 class="work-card__title h3"><a href="/work/brief-builder/" data-cursor="view">Brief Builder</a></h3>
-    <p class="work-card__type label">Interactive product concept</p>
-    <p class="work-card__sum">A guided tool concept that helps first-time website owners turn a vague idea into a one-page brief and a suggested sitemap. Try the prototype in your browser.</p>
-    <ul class="taglist" role="list"><li>Product concept</li><li>User flows</li><li>Prototyping</li><li>Accessibility</li></ul>
+    <h3 class="work-card__title h3"><a href="/work/instruction/" data-cursor="view">Instruction</a></h3>
+    <p class="work-card__type label">Teaching portfolio</p>
+    <p class="work-card__sum">HyperDocs and a lesson plan from my English classroom, plus my class website. Preview each one live.</p>
+    <ul class="taglist" role="list"><li>HyperDocs</li><li>Lesson planning</li><li>Google Sites</li><li>English II</li></ul>
   </div>
 </article></div>
   </div>
@@ -190,7 +250,7 @@
 <section class="section section--tight" aria-labelledby="stories-title">
   <div class="container">
     <div class="sec-head">
-      <h2 id="stories-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Data</span></span> <span class="sw"><span class="sw__i" style="--i:1">Stories.</span></span></h2>
+      <h2 id="stories-title" class="h2" data-reveal="words"><span class="sw"><span class="sw__i" style="--i:0">Data</span></span> <span class="sw"><span class="sw__i" style="--i:1">Stories</span></span></h2>
       <div class="measure muted" data-reveal="fade">
         <p>Interactive pieces rebuilt from my own reporting, including articles written for BORGEN Magazine and The Borgen Project. Writing and design doing the same job.</p>
       </div>
