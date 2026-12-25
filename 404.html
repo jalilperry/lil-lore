@@ -34,9 +34,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/chillax-variable.46c35fc4.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="/assets/css/main.3bce8f4f.css">
+<link rel="stylesheet" href="/assets/css/main.5f89d06d.css">
 <script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 <script defer src="/assets/js/main.4f24b580.js"></script>
+<script defer src="/assets/js/lost.9929f8f0.js"></script>
 <script defer src="/assets/js/glass.cb0960da.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 
@@ -83,24 +84,19 @@
 </div>
 <main id="main" tabindex="-1">
 
-<section class="section lost" style="padding-top:calc(var(--header-h) + 3rem)">
+<section class="section lost" data-rain data-dot="/assets/img/chromey-dot.654269d3.webp">
+  <canvas class="lost__rain" aria-hidden="true"></canvas>
   <div class="container">
-    <div class="lost__grid">
-      <div class="lost__copy">
-        <p class="kicker kicker--warn">Error 404</p>
-        <h1 class="h1 lost__h1">That page is not here.</h1>
-        <p class="lede lost__say" data-lost-say>Chromey took it.</p>
-        <p class="muted lost__sub">The link is probably old or mistyped. These are better places to be.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="/">Go to the homepage<span class="btn__orb" aria-hidden="true"></span></a>
-          <a class="btn btn--ghost" href="/work/">Selected work</a>
-          <a class="btn btn--ghost" href="/play/">Fight him</a>
-        </div>
+    <div class="lost__copy">
+      <p class="kicker kicker--warn">Error 404</p>
+      <h1 class="h1 lost__h1">That page is not here</h1>
+      <p class="lede lost__say">It rolled off with the dots</p>
+      <p class="muted lost__sub">The link is probably old or mistyped. Here’s where the fun is</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/play/" data-rain-stop>Play Chromey<span class="btn__orb" aria-hidden="true"></span></a>
+        <a class="btn btn--ghost" href="/contact/" data-rain-stop>Connect with the designer</a>
       </div>
-      <div class="lost__stage" data-lost data-sprite="/assets/img/chromey-evil.6797099e.webp" data-frames="16">
-        <canvas class="lost__cv" width="520" height="520"
-          aria-label="A small, angry orange blob called Chromey, who follows your cursor around."></canvas>
-      </div>
+      <p class="lost__home"><a class="link" href="/">Or go to the homepage</a></p>
     </div>
   </div>
 </section>
