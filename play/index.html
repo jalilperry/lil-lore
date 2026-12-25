@@ -34,10 +34,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/chillax-variable.46c35fc4.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="/assets/css/main.cade01b5.css">
+<link rel="stylesheet" href="/assets/css/main.e72081b5.css">
 <script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 <script defer src="/assets/js/main.4f24b580.js"></script>
-<script defer src="/assets/js/game.692bbae1.js"></script>
+<script defer src="/assets/js/game.fd14e6fa.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","@id":"https://lil-lore.com/play/#game","name":"Chromey","url":"https://lil-lore.com/play/","description":"A small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, playable with a keyboard.","applicationCategory":"GameApplication","gamePlatform":"Web browser","playMode":"SinglePlayer","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Jalil Perry"},"publisher":{"@id":"https://lil-lore.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://lil-lore.com/play/"}]}]</script>
 </head>
@@ -113,7 +113,8 @@
 <div class="chromey" data-chromey
      data-sprite-chromey="/assets/img/runner-chromey.f6938686.webp"
      data-sprite-kroma="/assets/img/runner-kroma.08acf5e2.webp"
-     data-sprite-dot="/assets/img/chromey-dot.654269d3.webp">
+     data-sprite-dot="/assets/img/chromey-dot.654269d3.webp"
+     data-sprite-kupid="/assets/img/runner-kupid.c7ddb312.webp">
   <div class="chromey__hud">
     <p class="chromey__stat"><span>Score</span><b data-score>0</b></p>
     <p class="chromey__stat"><span>Dots</span><b data-dots>0</b></p>
@@ -131,6 +132,7 @@
       <label class="mode"><input type="radio" name="mode" value="classic" checked><span>Classic</span></label>
       <label class="mode mode--tg"><input type="radio" name="mode" value="thanksgiving"><span>Thanksgiving</span></label>
       <label class="mode mode--xm"><input type="radio" name="mode" value="christmas"><span>Christmas</span></label>
+      <label class="mode mode--vd"><input type="radio" name="mode" value="valentine"><span>Valentine’s</span></label>
     </fieldset>
     <fieldset class="runners">
       <legend class="visually-hidden">Who is running</legend>
@@ -248,6 +250,57 @@
   </g>
 </svg>
         <span><b>Kroma Rose</b><small>Sweet. Until you’re in her lane.</small></span>
+      </label>
+      <label class="runner runner--kupid">
+        <input type="radio" name="runner" value="kupid">
+        <svg class="face face--kupid" viewBox="-10 -16 144 140" role="img" aria-label="Kupid Khroma: a baby pink chrome ball with little white wings, a white arrow with a red heart tip, deep brown eyes and a wink.">
+  <defs>
+    <radialGradient id="f-kupid-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#fffafc"/><stop offset=".35" stop-color="#fbd3df"/>
+      <stop offset=".75" stop-color="#ef9fb9"/><stop offset="1" stop-color="#b65a7c"/>
+    </radialGradient>
+    <radialGradient id="f-kupid-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#9a5a3a"/><stop offset=".6" stop-color="#5a2f1c"/><stop offset="1" stop-color="#2e170d"/>
+    </radialGradient>
+    <linearGradient id="f-kupid-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1dbe3"/>
+    </linearGradient>
+    <radialGradient id="f-kupid-blush"><stop offset="0" stop-color="#ff5c86" stop-opacity=".6"/><stop offset="1" stop-color="#ff5c86" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <g class="face__wings" fill="#fff" stroke="#2a2420" stroke-width="2" stroke-linejoin="round"><path d="M18 58 C8 46 -4 46 -9 53 C-5 55 -3 57 -5 61 C-1 62 1 64 -1 68 C4 69 7 71 6 75 C11 75 15 73 18 70 Z"/><path d="M 102 58 C 112 46 124 46 129 53 C 125 55 123 57 125 61 C 121 62 119 64 121 68 C 116 69 113 71 114 75 C 109 75 105 73 102 70 Z"/></g>
+  <path d="M6 6 L118 44" stroke="#2a2420" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M6 6 L118 44" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M2 2 l9 -3 l-2 7 Z M3 9 l9 -1 l-5 6 Z" fill="#e0243f" stroke="#2a2420" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-kupid-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".55"/>
+  <path d="M116 47 C112 40 116 35 120 38 C123 33 129 38 125 45 L119 51 Z" fill="#e0243f" stroke="#2a2420" stroke-width="1.8" stroke-linejoin="round" transform="rotate(-20 120 44)"/>
+  <ellipse cx="33" cy="76" rx="9" ry="5" fill="url(#f-kupid-blush)"/><ellipse cx="89" cy="74" rx="9" ry="5" fill="url(#f-kupid-blush)"/>
+  <path d="M33 39 Q42 33 53 37" fill="none" stroke="#7a3a4e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 39 Q79 35 90 40" fill="none" stroke="#7a3a4e" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-kupid-white)" stroke="#2a2420" stroke-width="2.2"/>
+  <circle cx="46" cy="58" r="7.6" fill="url(#f-kupid-iris)"/>
+  <circle cx="46" cy="58" r="3.8" fill="#15120f"/>
+  <path d="M42.6 53.4 c-1.3 -1.4 -3.3 .2 -2 1.8 l2 2 l2 -2 c1.3 -1.6 -.7 -3.2 -2 -1.8 Z" fill="#fff"/>
+  <circle cx="48.6" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+  <path d="M33.5 50 q-6 -2 -9 -7 M33 55 q-7 0 -11 -4" fill="none" stroke="#2a2420" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M68 57 Q78 50 89 57" fill="none" stroke="#2a2420" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M88 55 q4 -3 6 -7" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M48 80 Q58 85 70 82 Q78 80 82 74" fill="none" stroke="#2a2420" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M79 76.5 q3 1 4 -3" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="118.4" cy="71.0" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="75.1" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="77.3" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="76.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="73.2" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="68.8" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="65.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="64.7" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="66.9" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="112" cy="71" r="6.800000000000001" fill="#fff"/><circle cx="109.875" cy="68.875" r="2.55" fill="#eef1f4"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg>
+        <span><b>Kupid Khroma</b><small>Never misses. Ask your ex.</small></span>
       </label>
     </fieldset>
     <ul class="chromey__rules">
@@ -389,6 +442,52 @@
     <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
     <circle cx="112" cy="70" r="7" fill="url(#f-kroma-o-gold)" stroke="#2a2420" stroke-width="2"/>
        <path d="M108 71 H116" stroke="#2a2420" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg><svg class="face face--kupid" viewBox="-10 -16 144 140" aria-hidden="true">
+  <defs>
+    <radialGradient id="f-kupid-o-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#fffafc"/><stop offset=".35" stop-color="#fbd3df"/>
+      <stop offset=".75" stop-color="#ef9fb9"/><stop offset="1" stop-color="#b65a7c"/>
+    </radialGradient>
+    <radialGradient id="f-kupid-o-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#9a5a3a"/><stop offset=".6" stop-color="#5a2f1c"/><stop offset="1" stop-color="#2e170d"/>
+    </radialGradient>
+    <linearGradient id="f-kupid-o-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1dbe3"/>
+    </linearGradient>
+    <radialGradient id="f-kupid-o-blush"><stop offset="0" stop-color="#ff5c86" stop-opacity=".6"/><stop offset="1" stop-color="#ff5c86" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <g class="face__wings" fill="#fff" stroke="#2a2420" stroke-width="2" stroke-linejoin="round"><path d="M18 58 C8 46 -4 46 -9 53 C-5 55 -3 57 -5 61 C-1 62 1 64 -1 68 C4 69 7 71 6 75 C11 75 15 73 18 70 Z"/><path d="M 102 58 C 112 46 124 46 129 53 C 125 55 123 57 125 61 C 121 62 119 64 121 68 C 116 69 113 71 114 75 C 109 75 105 73 102 70 Z"/></g>
+  <path d="M6 6 L118 44" stroke="#2a2420" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M6 6 L118 44" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M2 2 l9 -3 l-2 7 Z M3 9 l9 -1 l-5 6 Z" fill="#e0243f" stroke="#2a2420" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-kupid-o-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".55"/>
+  <path d="M116 47 C112 40 116 35 120 38 C123 33 129 38 125 45 L119 51 Z" fill="#e0243f" stroke="#2a2420" stroke-width="1.8" stroke-linejoin="round" transform="rotate(-20 120 44)"/>
+  <ellipse cx="33" cy="76" rx="9" ry="5" fill="url(#f-kupid-o-blush)"/><ellipse cx="89" cy="74" rx="9" ry="5" fill="url(#f-kupid-o-blush)"/>
+  <path d="M33 39 Q42 33 53 37" fill="none" stroke="#7a3a4e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 39 Q79 35 90 40" fill="none" stroke="#7a3a4e" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-kupid-o-white)" stroke="#2a2420" stroke-width="2.2"/>
+  <circle cx="46" cy="58" r="7.6" fill="url(#f-kupid-o-iris)"/>
+  <circle cx="46" cy="58" r="3.8" fill="#15120f"/>
+  <path d="M42.6 53.4 c-1.3 -1.4 -3.3 .2 -2 1.8 l2 2 l2 -2 c1.3 -1.6 -.7 -3.2 -2 -1.8 Z" fill="#fff"/>
+  <circle cx="48.6" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+  <path d="M33.5 50 q-6 -2 -9 -7 M33 55 q-7 0 -11 -4" fill="none" stroke="#2a2420" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M68 57 Q78 50 89 57" fill="none" stroke="#2a2420" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M88 55 q4 -3 6 -7" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M48 80 Q58 85 70 82 Q78 80 82 74" fill="none" stroke="#2a2420" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M79 76.5 q3 1 4 -3" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="118.4" cy="71.0" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="75.1" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="77.3" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="76.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="73.2" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="68.8" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="65.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="64.7" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="66.9" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="112" cy="71" r="6.800000000000001" fill="#fff"/><circle cx="109.875" cy="68.875" r="2.55" fill="#eef1f4"/>
     <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
     <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
     <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
