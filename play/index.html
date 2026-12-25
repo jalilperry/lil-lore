@@ -35,11 +35,11 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/chillax-variable.46c35fc4.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="/assets/css/main.5f89d06d.css">
+<link rel="stylesheet" href="/assets/css/main.00bfa29f.css">
 <script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 <script defer src="/assets/js/main.3637f898.js"></script>
 <script defer src="/assets/js/glass.cb0960da.js"></script>
-<script defer src="/assets/js/game.40fc1fab.js"></script>
+<script defer src="/assets/js/game.6d438b82.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","@id":"https://lil-lore.com/play/#game","name":"Chromey","url":"https://lil-lore.com/play/","description":"A small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, playable with a keyboard.","applicationCategory":"GameApplication","gamePlatform":"Web browser","playMode":"SinglePlayer","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Jalil Perry"},"publisher":{"@id":"https://lil-lore.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://lil-lore.com/play/"}]}]</script>
 <link rel="stylesheet" href="/assets/css/lore.e793efd9.css">
@@ -512,6 +512,12 @@ body:has(.shade:not([hidden])) :is(.lore-pop,.lore-tab){visibility:hidden}
     <p class="chromey__kicker">Run over</p>
     <p class="chromey__final"><b data-final>0</b></p>
     <p class="chromey__copy" data-verdict></p>
+    <fieldset class="again-runners again-modes">
+      <legend>Edit</legend>
+      <label class="mode"><input type="radio" name="mode-again" value="classic"><span>Classic</span></label>
+      <label class="mode mode--xm"><input type="radio" name="mode-again" value="christmas"><span>Christmas</span></label>
+      <label class="mode mode--vd"><input type="radio" name="mode-again" value="valentine"><span>Valentine’s</span></label>
+    </fieldset>
     <fieldset class="again-runners">
       <legend>Run again as</legend>
       <label class="mode"><input type="radio" name="runner-again" value="chromey"><span>Chromey</span></label>
