@@ -1,0 +1,1 @@
+(function(){var S='.btn,.tabs__tab,.menu-toggle,.icon-btn,.ytq__btn';document.addEventListener('pointermove',function(e){var b=e.target.closest&&e.target.closest(S);if(!b)return;var r=b.getBoundingClientRect();b.style.setProperty('--gx',(e.clientX-r.left)+'px');b.style.setProperty('--gy',(e.clientY-r.top)+'px')},{passive:true});})();
