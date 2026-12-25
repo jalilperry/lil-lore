@@ -37,8 +37,29 @@
 <link rel="stylesheet" href="/assets/css/main.e72081b5.css">
 <script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 <script defer src="/assets/js/main.4f24b580.js"></script>
+<script defer src="/assets/js/nye.176b227d.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://lil-lore.com/#org","name":"lil.lore","url":"https://lil-lore.com/","description":"lil.lore is an independent digital experience studio that turns ideas into meaningful, visually compelling, and functional digital solutions.","founder":{"@type":"Person","@id":"https://lil-lore.com/about/#person","name":"Jalil Perry","jobTitle":"Digital Experience Designer & Creative Visionary","url":"https://lil-lore.com/about/","image":"https://lil-lore.com/assets/img/jalil-perry-headshot.eb4af325.webp"},"areaServed":[{"@type":"Place","name":"Fayetteville, North Carolina"},{"@type":"Place","name":"Cumberland County, North Carolina"},{"@type":"Place","name":"North Carolina"},{"@type":"Place","name":"Remote, United States"}],"knowsAbout":["Web design","Website design for small businesses","UX design","Digital strategy","Information architecture","Accessibility"],"sameAs":["https://www.linkedin.com/in/jalilperry","https://www.instagram.com/lil.lorestudio/"]},{"@context":"https://schema.org","@type":"WebSite","@id":"https://lil-lore.com/#website","url":"https://lil-lore.com/","name":"lil.lore","publisher":{"@id":"https://lil-lore.com/#org"}}]</script>
+<style id="nye-style">
+.nye{position:relative;z-index:2;grid-column:1/span 8;justify-self:start;align-self:start;display:inline-flex;align-items:center;gap:.9rem;margin:clamp(1rem,3vw,2.2rem) 0 0;padding:.5rem .55rem .5rem 1rem;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(238,239,241,.86));box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px var(--line-strong),0 14px 30px -22px rgba(30,32,36,.55);font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--ink-2)}
+.nye[hidden]{display:none}
+.nye__lead{display:inline-flex;align-items:center;gap:.5rem;letter-spacing:.02em;white-space:nowrap}
+.nye__lead i{width:.5rem;height:.5rem;border-radius:50%;background:#e87532;box-shadow:0 0 0 3px rgba(232,117,50,.18)}
+.nye__clock{display:inline-flex;gap:.3rem}
+.nye__clock span{display:grid;justify-items:center;min-width:2.6rem;padding:.28rem .4rem .22rem;border-radius:.8rem;background:#1f2226;color:#f4f2ee;line-height:1}
+.nye__clock b{font-family:var(--display);font-weight:400;font-size:1.15rem;letter-spacing:-.01em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff 0%,#dfe3e8 40%,#9aa1aa 55%,#f2f4f6 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nye__clock small{font-size:.56rem;color:#9aa1aa;margin-top:.15rem}
+.nye__done{padding:.32rem .5rem .32rem 0;font-family:var(--display);font-size:1rem;color:var(--ink)}
+.nye__done b{font-weight:500;color:#c85a17}
+@media (max-width:799px){.nye{grid-column:1/-1;margin:.5rem 0 1rem;gap:.6rem;padding-left:.8rem}.nye__clock span{min-width:2.2rem}.nye__clock b{font-size:1rem}}
+@media (max-width:380px){.nye__lead span{display:none}}
+[data-theme=dark] .nye{background:linear-gradient(180deg,rgba(44,47,52,.95),rgba(30,32,36,.92));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.12),0 14px 30px -22px #000;color:#c9ced6}
+[data-theme=dark] .nye__clock span{background:#f4f2ee;color:#1f2226}
+[data-theme=dark] .nye__clock b{background:linear-gradient(180deg,#3b4148 0%,#1b1f23 50%,#5b636c 100%);-webkit-background-clip:text;background-clip:text}
+[data-theme=dark] .nye__clock small{color:#6b7076}
+[data-theme=dark] .nye__done{color:#f4f2ee}
+[data-theme=dark] .nye__done b{color:#f08a4c}
+</style>
 </head>
 <body class="page home" data-page="home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -109,6 +130,11 @@
   </div>
       </div>
     </figure>
+    <p class="nye" data-nye hidden role="timer" aria-label="Countdown to 2027">
+      <span class="nye__lead" data-nye-lead><i aria-hidden="true"></i><span>Loading 2027</span></span>
+      <span class="nye__clock" data-nye-clock aria-hidden="true"><span><b data-u="d">00</b><small>days</small></span><span><b data-u="h">00</b><small>hrs</small></span><span><b data-u="m">00</b><small>min</small></span><span><b data-u="s">00</b><small>sec</small></span></span>
+      <span class="nye__done" data-nye-done hidden>Happy New Year <b>2027 is live</b></span>
+    </p>
     <h1 id="hero-title" class="hero__title">Your vision.<br>My hands.</h1>
     <div class="hero__copy">
       <p class="hero__sub">lil.lore — an independent digital experience studio.</p>
