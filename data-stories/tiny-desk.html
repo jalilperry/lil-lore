@@ -13,6 +13,7 @@
 .setlist .album{margin-left:auto;font-size:11px;color:var(--muted)}
 .ctrl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 </style><script src="/assets/js/park.713a2506.js" defer></script>
+<link rel="stylesheet" href="/assets/css/lore.c88675a9.css">
 </head>
 <body><canvas id="park" class="park" aria-hidden="true"></canvas><div class="wrap">
 <nav><a class="logo" href="/" aria-label="lil.lore studio — home"><span class="logo__name">lil<b aria-hidden="true"></b>lore</span><img class="logo__studio" src="/assets/img/studio.91c42cab.svg" alt="" width="101" height="38"></a><a href="index.html">Data Stories</a></nav>
@@ -104,4 +105,23 @@ document.querySelectorAll('button.tog').forEach(b=>b.onclick=()=>{document.query
  nodes.forEach(({g,p})=>g.style.opacity=(k==='all'||p.g===k||(k==='ret'&&p.r))?1:.15);cap.textContent=caps[k]});
 </script>
 <script src="video.js"></script>
+<aside class="lore-pop" data-lore hidden aria-labelledby="lore-pop-title">
+  <canvas class="lore-pop__heat" aria-hidden="true"></canvas>
+  <div class="lore-pop__grab" aria-hidden="true"></div>
+  <button class="lore-pop__x" type="button" data-lore-close aria-label="Close the newsletter sign-up"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <div class="lore-pop__stage" aria-hidden="true"><i class="lore-pop__ball"></i><b></b><b></b><i class="lore-pop__env"></i></div>
+  <p class="lore-pop__k">The Lore, a monthly letter</p>
+  <h2 class="lore-pop__t" id="lore-pop-title">Get the lore</h2>
+  <p class="lore-pop__sub">What I’m building, learning and launching at lil.lore. About once a month</p>
+  <form class="lore-pop__f" name="newsletter" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-lore-form novalidate>
+    <input type="hidden" name="form-name" value="newsletter">
+    <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <label class="vh" for="lore-email">Email</label>
+    <input id="lore-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+    <button class="lore-pop__btn" type="submit">Send me the lore</button>
+  </form>
+  <p class="lore-pop__msg" data-lore-msg role="status">No spam. Unsubscribe anytime</p>
+</aside>
+<button class="lore-tab" type="button" data-lore-tab hidden aria-label="Get the lore, open the newsletter sign-up"><i aria-hidden="true"></i>Get the lore</button>
+<script defer src="/assets/js/lore.3f75ae36.js"></script>
 </body></html>
