@@ -16,3 +16,17 @@
 .space .btn--primary{--glass-body:rgba(232,117,50,.88);--glass-body-up:rgba(240,138,75,.94)}
 }
 @media (prefers-reduced-motion:reduce){:is(.btn,.tabs__tab,.menu-toggle,.icon-btn,.ytq__btn):hover{transform:none}}
+
+.chromey:not([data-runner=kupid]) .chromey__stat--arrows{display:none}
+.chromey__stat--arrows b{display:inline-flex;align-items:center;gap:.25em}
+.chromey__stat--arrows svg{width:.85em;height:.85em}
+.chromey__passed{position:absolute;right:.9rem;top:3.6rem;z-index:3;list-style:none;margin:0;padding:0;display:grid;gap:.3rem;justify-items:end;pointer-events:none;font-size:.72rem}
+.chromey__passed[hidden]{display:none}
+.chromey__passed li{display:flex;gap:.45rem;align-items:baseline;padding:.28rem .7rem;border-radius:999px;background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#26292c;box-shadow:0 6px 16px -10px rgba(0,0,0,.45);animation:ll-pass .45s cubic-bezier(.34,1.56,.64,1)}
+.chromey__passed li b{font-family:var(--display);font-weight:600;font-variant-numeric:tabular-nums}
+.chromey__passed li:nth-child(2){opacity:.8}.chromey__passed li:nth-child(n+3){opacity:.55}
+[data-theme=dark] .chromey__passed li{background:rgba(30,33,36,.76);color:#f4f2ee}
+@keyframes ll-pass{from{transform:translateX(35%) scale(.9);opacity:0}}
+@media (prefers-reduced-motion:reduce){.chromey__passed li{animation:none}}
+.chromey__rules [data-rule-kupid]{display:none}
+.chromey[data-runner=kupid] .chromey__rules [data-rule-kupid]{display:list-item}
