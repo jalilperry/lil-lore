@@ -2,8 +2,8 @@
   var el=document.querySelector('[data-lore]');if(!el)return;
   var K='lore-pop',st='',tab=document.querySelector('[data-lore-tab]');
   try{st=localStorage.getItem(K)||''}catch(e){}
-  if(st==='done')return;
-  var tabbed=st.indexOf('later')===0;
+  if(/[?&]lore\b/.test(location.search)){st='';try{localStorage.removeItem(K)}catch(e){}}
+  var tabbed=st.indexOf('later')===0||st==='done';
   var still=matchMedia('(prefers-reduced-motion: reduce)'),form=el.querySelector('[data-lore-form]'),msg=el.querySelector('[data-lore-msg]'),shown=false,gone=false;
   function save(v){try{localStorage.setItem(K,v)}catch(e){}}
   function running(){return !!document.querySelector('.chromey.is-running')}
@@ -33,7 +33,7 @@
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){msg.textContent='Add a full email, like you@email.com';em.focus();return}
     var b=form.querySelector('button');b.disabled=true;msg.textContent='Sending';
     fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
-      .then(function(r){if(!r.ok)throw 0;msg.textContent='You’re in. Watch your inbox';el.classList.add('is-done');save('done');tab&&tab.remove();setTimeout(function(){hide('translateY(120%)')},2600)})
+      .then(function(r){if(!r.ok)throw 0;msg.textContent='You’re in. Watch your inbox';el.classList.add('is-done');save('done');setTimeout(function(){hide('translateY(120%)',true)},2600)})
       .catch(function(){b.disabled=false;msg.textContent='That didn’t send. Try again in a moment'});
   });
   // heat map (option C)
