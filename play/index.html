@@ -39,10 +39,19 @@
 <script>document.documentElement.className='js';try{if(sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('no-intro');var _t=localStorage.getItem('ll-theme');if(_t==='dark'||_t==='light'){document.documentElement.setAttribute('data-theme',_t)}else{var _h=new Date(),_m=_h.getHours()+_h.getMinutes()/60;if(_m>=19.5||_m<6)document.documentElement.setAttribute('data-theme','dark')}}catch(e){}</script>
 <script defer src="/assets/js/main.3637f898.js"></script>
 <script defer src="/assets/js/glass.cb0960da.js"></script>
-<script defer src="/assets/js/game.7ca45271.js"></script>
+<script defer src="/assets/js/game.40fc1fab.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1014048e1b614e76ad946495e515b9ad"}'></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","@id":"https://lil-lore.com/play/#game","name":"Chromey","url":"https://lil-lore.com/play/","description":"A small three-lane running game built by hand for lil.lore. No frameworks, a few kilobytes, playable with a keyboard.","applicationCategory":"GameApplication","gamePlatform":"Web browser","playMode":"SinglePlayer","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Jalil Perry"},"publisher":{"@id":"https://lil-lore.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lil-lore.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://lil-lore.com/play/"}]}]</script>
 <link rel="stylesheet" href="/assets/css/lore.e793efd9.css">
+<style>
+.shade{position:absolute;inset:0;z-index:6;display:grid;align-content:center;justify-items:center;gap:1.4rem;padding:1.5rem;text-align:center;background:#E87532;color:#1f2326}
+.shade[hidden]{display:none}
+body:has(.shade:not([hidden])) :is(.lore-pop,.lore-tab){visibility:hidden}
+.shade__face svg{width:clamp(88px,22vw,132px);height:auto;display:block;animation:shade-laugh .34s ease-in-out 6 alternate}
+.shade__line{margin:0;max-width:14ch;font-family:"Chillax",sans-serif;font-weight:600;font-size:clamp(1.9rem,7vw,3.1rem);line-height:1.08;text-wrap:balance;overflow-wrap:anywhere}
+@keyframes shade-laugh{from{transform:rotate(-7deg) translateY(0)}to{transform:rotate(7deg) translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.shade__face svg{animation:none}}
+</style>
 </head>
 <body class="page" data-page="">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -517,6 +526,67 @@
     <p class="chromey__keys" data-submit-msg role="status" hidden></p>
   </div>
 
+  <div class="shade" data-shade role="alertdialog" aria-modal="true" aria-labelledby="shade-line" hidden>
+    <div class="shade__face" aria-hidden="true"><svg class="face face--chromey" viewBox="0 -16 124 140" aria-hidden="true">
+  <defs>
+    <radialGradient id="f-chromey-s-ball" cx="40%" cy="32%" r="74%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d7dbe0"/>
+      <stop offset=".75" stop-color="#9aa1a9"/><stop offset="1" stop-color="#4d545b"/>
+    </radialGradient>
+    <radialGradient id="f-chromey-s-iris" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#b7c25a"/><stop offset=".6" stop-color="#6f8a3a"/><stop offset="1" stop-color="#3d5527"/>
+    </radialGradient>
+    <linearGradient id="f-chromey-s-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e2ee"/>
+    </linearGradient>
+    <linearGradient id="f-chromey-s-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9bfc6"/><stop offset="1" stop-color="#9198a0"/>
+    </linearGradient>
+    <radialGradient id="f-chromey-s-blush"><stop offset="0" stop-color="#ff6f91" stop-opacity=".55"/><stop offset="1" stop-color="#ff6f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f-chromey-s-gold" cx="35%" cy="35%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#e9b630"/><stop offset="1" stop-color="#9a6a0c"/></radialGradient>
+  </defs>
+  <ellipse cx="60" cy="118" rx="34" ry="4.5" fill="rgba(48,52,56,.16)"/>
+  <circle cx="60" cy="64" r="50" fill="url(#f-chromey-s-ball)" stroke="#2a2420" stroke-width="2.6"/>
+  <ellipse cx="54" cy="30" rx="30" ry="13" fill="#fff" opacity=".5"/>
+  
+  <path d="M33 43 L53 41.5" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+       <path d="M68 37 Q79 30 90 36" fill="none" stroke="#3a3f44" stroke-width="3.4" stroke-linecap="round"/>
+  
+    <ellipse cx="44" cy="56" rx="11" ry="14" fill="url(#f-chromey-s-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="46.5" cy="58" r="7.6" fill="url(#f-chromey-s-iris)"/>
+    <circle cx="46.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="43.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="48.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+    <ellipse cx="78" cy="56" rx="11" ry="14" fill="url(#f-chromey-s-white)" stroke="#2a2420" stroke-width="2.2"/>
+    <circle cx="80.5" cy="58" r="7.6" fill="url(#f-chromey-s-iris)"/>
+    <circle cx="80.5" cy="58" r="3.8" fill="#15120f"/>
+    <circle cx="77.9" cy="54.6" r="2.6" fill="#fff"/>
+    <circle cx="82.9" cy="60.6" r="1.1" fill="#fff" opacity=".9"/>
+       <clipPath id="f-chromey-s-l1"><ellipse cx="44" cy="56" rx="11" ry="14"/></clipPath>
+       <clipPath id="f-chromey-s-l2"><ellipse cx="78" cy="56" rx="11" ry="14"/></clipPath>
+       <rect clip-path="url(#f-chromey-s-l1)" x="32" y="41" width="24" height="13" fill="url(#f-chromey-s-lid)"/>
+       <rect clip-path="url(#f-chromey-s-l2)" x="66" y="41" width="24" height="11" fill="url(#f-chromey-s-lid)"/>
+       <path d="M33 54 Q44 55.5 55 54" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+       <path d="M67 52 Q78 53.5 89 52" fill="none" stroke="#2a2420" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M47 81 Q55 77 61 79 Q68 77 76 79 Q79 78 81 75.5 Q78 88 63 88 Q50 88 47 81 Z" fill="#a27c7a" stroke="#2a2420" stroke-width="2"/>
+       <path d="M48.5 81.5 Q63 82.5 80 77" fill="none" stroke="#4d3534" stroke-width="1.8" stroke-linecap="round"/>
+       <ellipse cx="61" cy="85" rx="6" ry="1.4" fill="#c9a3a1" opacity=".8"/>
+  <g class="face__hat">
+    <path d="M14 33 Q18 2 58 0 Q94 -2 104 22 Q112 38 113 62 Q106 48 101 36 Q99 32 106 33 Q60 40 14 33 Z" fill="#d8322b" stroke="#2a2420" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M52 5 Q86 4 98 26" fill="none" stroke="#a91f1c" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <circle cx="118.4" cy="71.0" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="75.1" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="77.3" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="76.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="73.2" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="106.0" cy="68.8" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.8" cy="65.5" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="113.1" cy="64.7" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="116.9" cy="66.9" r="3.6" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="112" cy="71" r="6.800000000000001" fill="#fff"/><circle cx="109.875" cy="68.875" r="2.55" fill="#eef1f4"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#2a2420" stroke-width="15" stroke-linecap="round"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10.6" stroke-linecap="round"/>
+    <circle cx="12.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="33.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="33.4" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="32.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="31.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="30.5" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="28.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <circle cx="12.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="20.7" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="29.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="38.2" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="46.9" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="55.6" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="64.4" cy="44.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="73.1" cy="43.8" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="81.8" cy="43.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="90.5" cy="42.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="99.3" cy="40.9" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/><circle cx="108.0" cy="39.2" r="3.4" fill="#fff" stroke="#2a2420" stroke-width="2"/>
+    <path d="M12 34 Q60 44 108 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+    <path d="M18 36 Q60 45 102 36" fill="none" stroke="#dfe3e8" stroke-width="2.4" stroke-linecap="round" transform="translate(0 2.5)"/>
+  </g>
+</svg></div>
+    <p class="shade__line" id="shade-line" data-shade-line></p>
+    <button class="btn btn--primary" type="button">Pick a better name<span class="btn__orb" aria-hidden="true"></span></button>
+  </div>
+
   <p class="visually-hidden" aria-live="polite" data-live></p>
   <p class="chromey__audio">
     <button class="chip" type="button" data-sound aria-pressed="true">Sound on</button>
@@ -692,5 +762,9 @@
 </aside>
 <button class="lore-tab" type="button" data-lore-tab hidden aria-label="Get the lore, open the newsletter sign-up"><i aria-hidden="true"></i>Get the lore</button>
 <script defer src="/assets/js/lore.50ee23f4.js"></script>
+<form name="chromey-shade" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="chromey-shade">
+  <input name="tried"><input name="city"><input name="clapback"><input name="bot-field">
+</form>
 </body>
 </html>
