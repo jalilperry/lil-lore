@@ -63,3 +63,9 @@
 .chromey[data-mode=valentine] .chromey__beat li b{color:#ffb6d2}
 .chromey[data-mode] .chromey__beat li{border-top-color:rgba(255,255,255,.16)}
 @media (max-width:40rem){.chromey__beat{width:8rem;font-size:.6rem;top:3.1rem;right:.5rem}}
+
+.chromey__beat,.chromey[data-mode] .chromey__beat{background:#183a2c;-webkit-backdrop-filter:none;backdrop-filter:none}
+.chromey[data-mode=christmas] .chromey__beat{background:#86142a}
+.chromey[data-mode=valentine] .chromey__beat{background:#08545a}
+.chromey__beat li:nth-child(n+2){opacity:1}
+.chromey__beat li:nth-child(n+2) span{opacity:.8}
